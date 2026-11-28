@@ -1,0 +1,1801 @@
+account_id,created_date,segment,country,acquisition_channel,initial_plan,industry,employee_band,initial_mrr_usd
+AC00001,2024-03-06,SMB,Canada,Organic Search,Starter,Education,1-49,57.48
+AC00002,2025-07-19,SMB,United Kingdom,Referral,Growth,Professional Services,1-49,139.81
+AC00003,2025-04-23,SMB,United States,Partner,Growth,Education,1-49,157.18
+AC00004,2024-11-16,SMB,Germany,Referral,Starter,Professional Services,1-49,44.32
+AC00005,2024-11-12,Enterprise,Australia,Organic Search,Business,Retail,500+,631.5
+AC00006,2025-09-19,SMB,United Kingdom,Paid Search,Starter,Education,1-49,53.83
+AC00007,2024-03-03,SMB,India,Paid Search,Growth,Technology,1-49,128.19
+AC00008,2025-05-24,SMB,United States,Organic Search,Business,Education,1-49,574.79
+AC00009,2024-05-27,SMB,United States,Outbound,Starter,Professional Services,1-49,45.19
+AC00010,2024-03-09,SMB,Canada,Paid Search,Business,Education,1-49,583.0
+AC00011,2025-01-19,Mid-Market,India,Referral,Starter,Retail,50-499,47.33
+AC00012,2025-12-14,Mid-Market,United States,Referral,Business,Technology,50-499,482.02
+AC00013,2025-06-21,Mid-Market,United States,Outbound,Enterprise,Education,50-499,1705.5
+AC00014,2025-07-10,Enterprise,United States,Organic Search,Starter,Professional Services,500+,78.0
+AC00015,2025-06-08,Enterprise,Germany,Organic Search,Growth,Financial Services,500+,339.68
+AC00016,2025-07-28,Enterprise,United States,Paid Search,Growth,Financial Services,500+,345.33
+AC00017,2025-01-10,SMB,United Kingdom,Paid Search,Growth,Professional Services,1-49,142.01
+AC00018,2024-04-03,SMB,India,Paid Search,Business,Healthcare,1-49,422.28
+AC00019,2025-09-05,SMB,United States,Outbound,Growth,Retail,1-49,147.09
+AC00020,2024-11-25,SMB,United Kingdom,Paid Search,Growth,Healthcare,1-49,157.68
+AC00021,2024-12-31,SMB,United Kingdom,Organic Search,Starter,Healthcare,1-49,52.65
+AC00022,2024-09-28,Mid-Market,Germany,Paid Search,Growth,Professional Services,50-499,175.23
+AC00023,2024-05-13,SMB,United States,Outbound,Business,Healthcare,1-49,520.77
+AC00024,2025-11-08,SMB,United Kingdom,Outbound,Starter,Professional Services,1-49,44.13
+AC00025,2025-07-25,SMB,United States,Outbound,Growth,Financial Services,1-49,136.74
+AC00026,2025-04-15,SMB,Australia,Referral,Starter,Financial Services,1-49,41.42
+AC00027,2024-10-21,SMB,Germany,Outbound,Business,Technology,1-49,564.45
+AC00028,2025-08-24,Mid-Market,United States,Partner,Growth,Education,50-499,126.3
+AC00029,2025-02-02,SMB,United States,Organic Search,Growth,Financial Services,1-49,159.82
+AC00030,2024-11-20,Mid-Market,India,Referral,Starter,Technology,50-499,52.36
+AC00031,2024-11-25,SMB,United States,Outbound,Growth,Education,1-49,171.87
+AC00032,2024-06-15,SMB,United States,Paid Search,Enterprise,Financial Services,1-49,1249.54
+AC00033,2024-03-08,SMB,United Kingdom,Partner,Growth,Professional Services,1-49,132.81
+AC00034,2025-02-09,Mid-Market,United States,Referral,Growth,Healthcare,50-499,180.19
+AC00035,2025-10-11,Mid-Market,United States,Referral,Business,Education,50-499,527.7
+AC00036,2024-02-16,SMB,United Kingdom,Organic Search,Growth,Retail,1-49,149.89
+AC00037,2025-09-19,Enterprise,United States,Partner,Growth,Professional Services,500+,335.51
+AC00038,2025-08-27,SMB,United Kingdom,Outbound,Starter,Retail,1-49,59.1
+AC00039,2024-07-21,Mid-Market,Australia,Organic Search,Starter,Retail,50-499,45.0
+AC00040,2025-04-06,SMB,United Kingdom,Paid Search,Business,Education,1-49,601.63
+AC00041,2024-04-30,SMB,United States,Organic Search,Business,Retail,1-49,423.61
+AC00042,2025-07-08,Mid-Market,Germany,Organic Search,Business,Retail,50-499,618.74
+AC00043,2025-05-27,SMB,United States,Content,Business,Financial Services,1-49,436.22
+AC00044,2024-09-16,SMB,Australia,Referral,Growth,Healthcare,1-49,137.05
+AC00045,2024-02-19,SMB,United States,Paid Search,Starter,Financial Services,1-49,41.33
+AC00046,2025-12-10,SMB,Germany,Paid Search,Growth,Education,1-49,173.09
+AC00047,2024-11-21,Mid-Market,United States,Content,Enterprise,Financial Services,50-499,1863.11
+AC00048,2025-10-14,Mid-Market,United States,Paid Search,Business,Professional Services,50-499,465.89
+AC00049,2025-05-10,Mid-Market,United Kingdom,Outbound,Growth,Financial Services,50-499,141.03
+AC00050,2025-07-22,SMB,United States,Paid Search,Growth,Financial Services,1-49,137.91
+AC00051,2025-07-09,SMB,United States,Organic Search,Business,Technology,1-49,433.97
+AC00052,2024-05-22,SMB,Australia,Partner,Business,Retail,1-49,576.02
+AC00053,2024-09-23,SMB,Germany,Organic Search,Business,Retail,1-49,412.83
+AC00054,2024-12-07,SMB,United States,Partner,Growth,Retail,1-49,184.09
+AC00055,2024-12-29,Enterprise,India,Paid Search,Starter,Education,500+,99.78
+AC00056,2024-02-02,Mid-Market,Germany,Outbound,Growth,Education,50-499,127.14
+AC00057,2025-02-03,Mid-Market,Germany,Outbound,Starter,Professional Services,50-499,50.88
+AC00058,2024-04-22,SMB,Canada,Outbound,Enterprise,Healthcare,1-49,1868.93
+AC00059,2025-06-27,SMB,Canada,Organic Search,Growth,Financial Services,1-49,176.37
+AC00060,2025-05-14,SMB,United Kingdom,Outbound,Growth,Retail,1-49,167.15
+AC00061,2025-11-05,SMB,Canada,Content,Starter,Financial Services,1-49,39.7
+AC00062,2025-06-28,SMB,India,Paid Search,Growth,Healthcare,1-49,123.78
+AC00063,2024-09-25,SMB,United States,Paid Search,Growth,Financial Services,1-49,172.44
+AC00064,2025-12-08,SMB,United States,Outbound,Starter,Financial Services,1-49,47.5
+AC00065,2024-10-27,Enterprise,United States,Organic Search,Business,Technology,500+,1202.35
+AC00066,2024-08-26,SMB,India,Partner,Growth,Education,1-49,168.76
+AC00067,2025-10-23,Enterprise,United Kingdom,Outbound,Growth,Professional Services,500+,287.0
+AC00068,2024-09-27,SMB,Canada,Organic Search,Starter,Education,1-49,42.36
+AC00069,2024-02-25,SMB,Germany,Referral,Growth,Education,1-49,145.13
+AC00070,2024-12-09,SMB,India,Referral,Business,Professional Services,1-49,594.79
+AC00071,2025-08-04,SMB,United States,Paid Search,Business,Technology,1-49,473.55
+AC00072,2024-05-18,SMB,Germany,Outbound,Starter,Retail,1-49,40.58
+AC00073,2024-12-04,SMB,India,Organic Search,Enterprise,Professional Services,1-49,1846.18
+AC00074,2024-04-04,Mid-Market,United States,Paid Search,Business,Healthcare,50-499,552.05
+AC00075,2025-05-16,SMB,Australia,Outbound,Starter,Technology,1-49,51.13
+AC00076,2024-12-13,SMB,United States,Organic Search,Starter,Technology,1-49,57.48
+AC00077,2024-08-29,SMB,Canada,Outbound,Starter,Retail,1-49,48.27
+AC00078,2024-06-14,SMB,United Kingdom,Organic Search,Business,Education,1-49,620.41
+AC00079,2025-02-16,SMB,United States,Referral,Starter,Professional Services,1-49,58.11
+AC00080,2025-05-04,SMB,United States,Organic Search,Growth,Professional Services,1-49,138.01
+AC00081,2025-11-18,Enterprise,United States,Partner,Business,Technology,500+,580.18
+AC00082,2024-11-15,Mid-Market,United States,Outbound,Business,Professional Services,50-499,461.12
+AC00083,2024-04-27,Mid-Market,Canada,Outbound,Growth,Professional Services,50-499,163.41
+AC00084,2025-08-31,SMB,United States,Content,Business,Professional Services,1-49,542.76
+AC00085,2025-04-05,SMB,United States,Partner,Starter,Retail,1-49,50.72
+AC00086,2025-05-26,Mid-Market,Canada,Outbound,Business,Professional Services,50-499,616.08
+AC00087,2024-03-12,SMB,Canada,Referral,Starter,Education,1-49,49.61
+AC00088,2024-08-16,SMB,United Kingdom,Content,Starter,Retail,1-49,56.48
+AC00089,2025-07-15,SMB,India,Partner,Enterprise,Education,1-49,1643.12
+AC00090,2025-08-31,Mid-Market,United States,Content,Starter,Healthcare,50-499,50.63
+AC00091,2024-11-14,SMB,Germany,Organic Search,Starter,Healthcare,1-49,40.13
+AC00092,2025-08-11,Mid-Market,United States,Referral,Growth,Healthcare,50-499,163.29
+AC00093,2025-09-07,Mid-Market,Australia,Outbound,Starter,Financial Services,50-499,53.37
+AC00094,2024-10-10,SMB,India,Organic Search,Starter,Professional Services,1-49,41.95
+AC00095,2025-10-18,Mid-Market,Germany,Organic Search,Growth,Financial Services,50-499,172.57
+AC00096,2024-07-29,SMB,United Kingdom,Content,Business,Professional Services,1-49,504.06
+AC00097,2024-06-24,SMB,Canada,Paid Search,Business,Technology,1-49,471.99
+AC00098,2025-05-13,SMB,United States,Organic Search,Starter,Education,1-49,57.37
+AC00099,2025-04-10,Enterprise,Canada,Paid Search,Growth,Financial Services,500+,198.64
+AC00100,2024-04-12,SMB,Australia,Paid Search,Business,Technology,1-49,538.84
+AC00101,2025-08-31,SMB,India,Partner,Starter,Healthcare,1-49,52.83
+AC00102,2024-05-26,SMB,United Kingdom,Content,Starter,Healthcare,1-49,40.36
+AC00103,2025-08-11,SMB,United States,Content,Starter,Professional Services,1-49,48.52
+AC00104,2024-01-06,SMB,United Kingdom,Partner,Growth,Healthcare,1-49,134.14
+AC00105,2025-08-05,SMB,United States,Partner,Starter,Education,1-49,43.6
+AC00106,2025-07-29,SMB,United States,Paid Search,Business,Healthcare,1-49,546.27
+AC00107,2025-07-24,Mid-Market,United States,Outbound,Enterprise,Healthcare,50-499,1206.9
+AC00108,2025-05-01,SMB,Australia,Organic Search,Starter,Financial Services,1-49,60.57
+AC00109,2024-12-10,Mid-Market,United States,Organic Search,Growth,Professional Services,50-499,145.71
+AC00110,2025-05-30,SMB,United States,Content,Starter,Healthcare,1-49,45.79
+AC00111,2024-07-21,SMB,United States,Outbound,Starter,Professional Services,1-49,59.49
+AC00112,2025-07-24,SMB,Germany,Paid Search,Business,Financial Services,1-49,508.48
+AC00113,2025-02-10,SMB,Canada,Partner,Growth,Professional Services,1-49,160.39
+AC00114,2024-12-01,Enterprise,United States,Referral,Enterprise,Financial Services,500+,3743.29
+AC00115,2025-01-04,SMB,United States,Paid Search,Growth,Healthcare,1-49,177.63
+AC00116,2025-02-19,SMB,United Kingdom,Paid Search,Starter,Professional Services,1-49,42.06
+AC00117,2024-01-28,Mid-Market,United States,Organic Search,Growth,Education,50-499,124.67
+AC00118,2024-04-12,Mid-Market,United Kingdom,Referral,Starter,Professional Services,50-499,61.11
+AC00119,2024-06-28,SMB,United Kingdom,Referral,Business,Professional Services,1-49,401.19
+AC00120,2024-03-24,SMB,India,Referral,Growth,Retail,1-49,166.68
+AC00121,2024-11-17,Mid-Market,United States,Organic Search,Starter,Education,50-499,52.67
+AC00122,2025-05-03,Mid-Market,Canada,Content,Growth,Retail,50-499,156.25
+AC00123,2025-04-23,Enterprise,United States,Partner,Growth,Healthcare,500+,327.53
+AC00124,2024-12-10,SMB,India,Content,Business,Healthcare,1-49,622.06
+AC00125,2025-09-17,SMB,India,Organic Search,Starter,Professional Services,1-49,40.23
+AC00126,2025-02-17,SMB,Australia,Partner,Starter,Professional Services,1-49,52.75
+AC00127,2024-02-27,Enterprise,United Kingdom,Outbound,Starter,Professional Services,500+,86.15
+AC00128,2025-07-13,SMB,United States,Paid Search,Growth,Professional Services,1-49,139.71
+AC00129,2025-02-24,Mid-Market,Germany,Organic Search,Growth,Financial Services,50-499,179.07
+AC00130,2025-04-08,SMB,Australia,Paid Search,Starter,Retail,1-49,49.28
+AC00131,2025-02-17,SMB,United States,Paid Search,Growth,Retail,1-49,130.23
+AC00132,2025-02-08,Mid-Market,United Kingdom,Referral,Growth,Education,50-499,176.49
+AC00133,2024-03-07,SMB,United Kingdom,Paid Search,Starter,Education,1-49,59.99
+AC00134,2025-02-12,Mid-Market,Germany,Paid Search,Business,Education,50-499,421.55
+AC00135,2025-08-04,SMB,Canada,Partner,Growth,Healthcare,1-49,169.6
+AC00136,2024-08-10,SMB,Canada,Organic Search,Growth,Financial Services,1-49,133.62
+AC00137,2025-03-16,SMB,Canada,Paid Search,Growth,Financial Services,1-49,119.65
+AC00138,2024-01-23,SMB,United States,Partner,Starter,Professional Services,1-49,44.95
+AC00139,2024-09-11,SMB,United States,Organic Search,Business,Technology,1-49,591.17
+AC00140,2024-11-15,SMB,United States,Organic Search,Growth,Retail,1-49,128.67
+AC00141,2025-12-19,SMB,Germany,Organic Search,Growth,Financial Services,1-49,127.96
+AC00142,2024-06-05,Mid-Market,United Kingdom,Organic Search,Business,Financial Services,50-499,565.15
+AC00143,2024-07-21,SMB,United Kingdom,Referral,Business,Education,1-49,490.45
+AC00144,2024-10-25,Mid-Market,United States,Organic Search,Business,Education,50-499,432.54
+AC00145,2025-12-26,SMB,United States,Paid Search,Starter,Professional Services,1-49,44.27
+AC00146,2025-09-15,SMB,United Kingdom,Content,Starter,Healthcare,1-49,56.72
+AC00147,2024-01-26,SMB,United States,Content,Growth,Professional Services,1-49,160.99
+AC00148,2024-06-20,Mid-Market,United States,Organic Search,Growth,Healthcare,50-499,170.22
+AC00149,2025-08-23,Mid-Market,Australia,Paid Search,Growth,Professional Services,50-499,125.76
+AC00150,2024-02-12,SMB,United States,Referral,Business,Technology,1-49,502.07
+AC00151,2025-09-17,Mid-Market,United States,Outbound,Starter,Financial Services,50-499,56.78
+AC00152,2024-07-24,SMB,United Kingdom,Outbound,Starter,Financial Services,1-49,45.06
+AC00153,2025-11-01,SMB,Germany,Organic Search,Growth,Education,1-49,130.54
+AC00154,2024-08-02,SMB,United States,Organic Search,Starter,Healthcare,1-49,47.62
+AC00155,2024-11-13,SMB,Australia,Paid Search,Growth,Professional Services,1-49,141.55
+AC00156,2025-04-28,Mid-Market,India,Outbound,Business,Healthcare,50-499,440.85
+AC00157,2024-04-02,Mid-Market,Canada,Content,Growth,Education,50-499,183.16
+AC00158,2025-02-11,SMB,United Kingdom,Organic Search,Business,Healthcare,1-49,507.68
+AC00159,2025-01-04,SMB,Australia,Referral,Growth,Professional Services,1-49,159.97
+AC00160,2025-07-27,Mid-Market,United Kingdom,Organic Search,Business,Retail,50-499,426.39
+AC00161,2025-12-29,Enterprise,United Kingdom,Partner,Starter,Financial Services,500+,119.2
+AC00162,2025-04-30,SMB,United Kingdom,Content,Business,Professional Services,1-49,523.9
+AC00163,2024-10-26,SMB,United States,Referral,Business,Financial Services,1-49,608.46
+AC00164,2024-10-24,SMB,United States,Organic Search,Starter,Education,1-49,48.29
+AC00165,2024-11-01,SMB,United Kingdom,Referral,Growth,Financial Services,1-49,171.64
+AC00166,2025-08-18,Enterprise,United States,Paid Search,Business,Healthcare,500+,953.94
+AC00167,2024-08-22,SMB,United Kingdom,Outbound,Starter,Professional Services,1-49,51.97
+AC00168,2024-05-02,Mid-Market,United Kingdom,Paid Search,Business,Technology,50-499,607.35
+AC00169,2024-09-01,SMB,India,Outbound,Enterprise,Healthcare,1-49,1620.84
+AC00170,2024-01-17,SMB,United States,Paid Search,Business,Retail,1-49,558.89
+AC00171,2024-03-18,Mid-Market,Canada,Organic Search,Growth,Technology,50-499,177.93
+AC00172,2024-03-06,SMB,United Kingdom,Paid Search,Growth,Financial Services,1-49,181.25
+AC00173,2025-07-18,SMB,United States,Organic Search,Enterprise,Financial Services,1-49,1339.69
+AC00174,2025-06-12,Enterprise,United States,Paid Search,Growth,Retail,500+,164.6
+AC00175,2025-05-24,Mid-Market,United States,Partner,Starter,Education,50-499,51.34
+AC00176,2024-12-03,SMB,United States,Organic Search,Starter,Retail,1-49,61.15
+AC00177,2025-06-08,SMB,United States,Organic Search,Business,Retail,1-49,509.26
+AC00178,2024-04-27,SMB,United Kingdom,Organic Search,Growth,Healthcare,1-49,141.39
+AC00179,2025-10-20,SMB,United Kingdom,Organic Search,Starter,Retail,1-49,51.05
+AC00180,2025-01-01,SMB,United States,Outbound,Starter,Education,1-49,40.62
+AC00181,2025-11-16,SMB,United States,Content,Business,Professional Services,1-49,438.99
+AC00182,2024-04-21,Mid-Market,United States,Organic Search,Growth,Education,50-499,129.19
+AC00183,2024-12-29,Mid-Market,United Kingdom,Outbound,Business,Financial Services,50-499,405.47
+AC00184,2025-05-24,Mid-Market,United States,Outbound,Business,Financial Services,50-499,561.37
+AC00185,2024-12-28,Enterprise,United Kingdom,Content,Enterprise,Technology,500+,2308.67
+AC00186,2024-11-22,Mid-Market,United States,Paid Search,Business,Technology,50-499,437.04
+AC00187,2024-05-01,Mid-Market,United States,Paid Search,Starter,Healthcare,50-499,50.49
+AC00188,2024-10-05,Mid-Market,India,Referral,Growth,Financial Services,50-499,140.89
+AC00189,2024-06-23,SMB,United States,Outbound,Starter,Financial Services,1-49,47.87
+AC00190,2024-08-08,SMB,United States,Outbound,Enterprise,Financial Services,1-49,1412.04
+AC00191,2025-05-14,SMB,United States,Referral,Starter,Technology,1-49,39.29
+AC00192,2025-04-05,SMB,India,Paid Search,Growth,Healthcare,1-49,165.35
+AC00193,2025-03-19,SMB,Canada,Outbound,Business,Education,1-49,424.06
+AC00194,2024-09-21,SMB,Canada,Outbound,Starter,Healthcare,1-49,44.03
+AC00195,2025-12-02,SMB,India,Paid Search,Business,Education,1-49,441.94
+AC00196,2024-03-05,SMB,United States,Partner,Starter,Professional Services,1-49,46.51
+AC00197,2024-09-07,SMB,India,Paid Search,Growth,Retail,1-49,129.94
+AC00198,2024-03-27,Mid-Market,United States,Referral,Growth,Retail,50-499,142.46
+AC00199,2024-09-04,Mid-Market,Canada,Referral,Growth,Financial Services,50-499,135.51
+AC00200,2025-12-04,SMB,United Kingdom,Outbound,Growth,Professional Services,1-49,123.3
+AC00201,2024-09-24,SMB,United States,Content,Business,Professional Services,1-49,594.68
+AC00202,2025-10-26,SMB,India,Referral,Starter,Technology,1-49,45.94
+AC00203,2024-12-27,Mid-Market,United States,Paid Search,Growth,Technology,50-499,125.59
+AC00204,2025-05-26,Mid-Market,India,Paid Search,Business,Financial Services,50-499,516.31
+AC00205,2024-11-30,SMB,United States,Organic Search,Business,Financial Services,1-49,426.88
+AC00206,2024-07-13,Mid-Market,Canada,Paid Search,Starter,Professional Services,50-499,56.25
+AC00207,2025-07-12,SMB,India,Organic Search,Enterprise,Education,1-49,1240.74
+AC00208,2025-12-09,SMB,United States,Paid Search,Starter,Healthcare,1-49,49.45
+AC00209,2024-07-11,Enterprise,India,Organic Search,Growth,Financial Services,500+,248.4
+AC00210,2025-07-23,SMB,United Kingdom,Paid Search,Growth,Professional Services,1-49,129.86
+AC00211,2024-07-09,SMB,Australia,Outbound,Business,Financial Services,1-49,444.42
+AC00212,2025-06-08,SMB,United States,Paid Search,Starter,Retail,1-49,52.44
+AC00213,2025-07-30,SMB,United Kingdom,Partner,Starter,Education,1-49,60.81
+AC00214,2024-11-24,Enterprise,Canada,Content,Business,Retail,500+,736.81
+AC00215,2025-06-22,Enterprise,United Kingdom,Referral,Starter,Education,500+,121.5
+AC00216,2024-07-18,SMB,United States,Organic Search,Growth,Retail,1-49,129.41
+AC00217,2024-02-27,SMB,United States,Paid Search,Business,Financial Services,1-49,543.23
+AC00218,2024-03-11,Mid-Market,Germany,Referral,Growth,Healthcare,50-499,136.14
+AC00219,2024-11-22,SMB,United States,Referral,Starter,Professional Services,1-49,52.72
+AC00220,2025-10-21,Mid-Market,Australia,Organic Search,Starter,Financial Services,50-499,41.15
+AC00221,2024-04-03,Mid-Market,India,Referral,Enterprise,Education,50-499,1553.32
+AC00222,2024-11-29,SMB,United States,Referral,Growth,Retail,1-49,135.12
+AC00223,2025-05-29,Mid-Market,United States,Paid Search,Starter,Technology,50-499,54.23
+AC00224,2024-05-27,SMB,Canada,Partner,Starter,Financial Services,1-49,55.69
+AC00225,2025-06-11,SMB,United States,Organic Search,Starter,Education,1-49,57.9
+AC00226,2024-08-11,SMB,United Kingdom,Paid Search,Enterprise,Education,1-49,1868.62
+AC00227,2025-08-14,SMB,Canada,Outbound,Starter,Education,1-49,49.33
+AC00228,2025-02-27,Mid-Market,United Kingdom,Paid Search,Starter,Healthcare,50-499,53.99
+AC00229,2025-02-03,SMB,United States,Partner,Growth,Professional Services,1-49,120.44
+AC00230,2024-05-09,Enterprise,Canada,Paid Search,Starter,Professional Services,500+,111.07
+AC00231,2024-12-04,Enterprise,United Kingdom,Paid Search,Starter,Technology,500+,107.99
+AC00232,2025-09-18,SMB,United States,Content,Enterprise,Technology,1-49,1483.42
+AC00233,2024-01-15,SMB,United Kingdom,Paid Search,Business,Education,1-49,496.72
+AC00234,2025-07-08,Mid-Market,India,Organic Search,Starter,Financial Services,50-499,55.91
+AC00235,2024-12-26,Enterprise,Canada,Content,Growth,Technology,500+,348.94
+AC00236,2025-06-09,SMB,United Kingdom,Outbound,Starter,Healthcare,1-49,57.01
+AC00237,2025-04-29,SMB,United States,Partner,Starter,Technology,1-49,50.46
+AC00238,2024-11-11,SMB,United States,Organic Search,Growth,Retail,1-49,144.09
+AC00239,2024-08-13,SMB,United States,Organic Search,Growth,Education,1-49,182.6
+AC00240,2025-04-03,Mid-Market,United States,Partner,Business,Education,50-499,541.61
+AC00241,2024-04-12,SMB,India,Organic Search,Business,Financial Services,1-49,521.28
+AC00242,2025-03-02,Mid-Market,United States,Organic Search,Starter,Professional Services,50-499,52.39
+AC00243,2024-03-10,Mid-Market,Germany,Outbound,Enterprise,Financial Services,50-499,1624.08
+AC00244,2025-04-20,Mid-Market,United States,Paid Search,Growth,Education,50-499,167.01
+AC00245,2025-04-04,SMB,United States,Organic Search,Starter,Retail,1-49,51.4
+AC00246,2024-03-02,SMB,United Kingdom,Organic Search,Business,Professional Services,1-49,595.76
+AC00247,2025-07-07,Mid-Market,United States,Referral,Starter,Technology,50-499,58.16
+AC00248,2024-10-30,Mid-Market,Germany,Partner,Growth,Financial Services,50-499,148.85
+AC00249,2025-07-29,SMB,India,Outbound,Business,Professional Services,1-49,437.04
+AC00250,2024-01-31,Mid-Market,Germany,Organic Search,Starter,Professional Services,50-499,51.92
+AC00251,2024-05-11,SMB,United States,Organic Search,Business,Retail,1-49,538.59
+AC00252,2024-12-27,Mid-Market,Australia,Referral,Starter,Technology,50-499,50.74
+AC00253,2024-05-17,SMB,United States,Paid Search,Business,Education,1-49,599.18
+AC00254,2024-08-29,SMB,India,Referral,Starter,Education,1-49,41.25
+AC00255,2025-04-27,SMB,United Kingdom,Content,Starter,Technology,1-49,45.54
+AC00256,2024-04-15,SMB,United States,Referral,Growth,Technology,1-49,177.25
+AC00257,2025-05-10,SMB,United States,Paid Search,Business,Technology,1-49,610.15
+AC00258,2024-03-16,SMB,United States,Content,Starter,Financial Services,1-49,48.59
+AC00259,2024-05-08,SMB,United States,Organic Search,Business,Retail,1-49,442.46
+AC00260,2025-03-05,Mid-Market,India,Content,Starter,Healthcare,50-499,48.47
+AC00261,2025-08-03,SMB,Germany,Referral,Growth,Technology,1-49,149.79
+AC00262,2024-05-04,SMB,India,Referral,Growth,Professional Services,1-49,154.04
+AC00263,2024-08-07,Mid-Market,United States,Content,Starter,Healthcare,50-499,45.25
+AC00264,2025-11-07,SMB,United Kingdom,Referral,Enterprise,Professional Services,1-49,1410.08
+AC00265,2025-12-24,SMB,United States,Paid Search,Growth,Healthcare,1-49,163.16
+AC00266,2025-02-28,Mid-Market,United Kingdom,Paid Search,Growth,Financial Services,50-499,160.89
+AC00267,2024-11-22,Mid-Market,United States,Partner,Growth,Professional Services,50-499,163.59
+AC00268,2024-09-10,SMB,United States,Referral,Growth,Healthcare,1-49,144.5
+AC00269,2025-03-23,Mid-Market,United Kingdom,Organic Search,Growth,Financial Services,50-499,141.76
+AC00270,2025-03-07,SMB,United States,Outbound,Business,Financial Services,1-49,478.14
+AC00271,2024-08-03,SMB,United Kingdom,Partner,Growth,Technology,1-49,182.98
+AC00272,2024-01-17,Mid-Market,Canada,Paid Search,Growth,Technology,50-499,145.7
+AC00273,2024-04-20,SMB,United States,Organic Search,Growth,Financial Services,1-49,159.84
+AC00274,2025-12-01,Mid-Market,India,Referral,Growth,Financial Services,50-499,154.26
+AC00275,2024-11-01,SMB,United Kingdom,Organic Search,Growth,Professional Services,1-49,177.95
+AC00276,2024-12-18,Mid-Market,Germany,Organic Search,Growth,Healthcare,50-499,143.95
+AC00277,2024-12-07,SMB,Canada,Paid Search,Growth,Healthcare,1-49,148.31
+AC00278,2025-07-26,SMB,Australia,Organic Search,Business,Education,1-49,588.45
+AC00279,2024-02-17,SMB,Australia,Paid Search,Enterprise,Education,1-49,1307.77
+AC00280,2024-03-01,SMB,Germany,Partner,Enterprise,Retail,1-49,1600.08
+AC00281,2024-07-20,Mid-Market,Canada,Paid Search,Business,Financial Services,50-499,489.0
+AC00282,2024-12-21,SMB,United States,Content,Growth,Technology,1-49,185.3
+AC00283,2025-05-05,SMB,United States,Content,Business,Technology,1-49,561.19
+AC00284,2024-12-24,SMB,Canada,Referral,Starter,Financial Services,1-49,39.43
+AC00285,2024-11-18,SMB,United States,Content,Growth,Professional Services,1-49,175.49
+AC00286,2025-11-16,Mid-Market,United States,Outbound,Starter,Financial Services,50-499,54.71
+AC00287,2024-04-27,SMB,United States,Paid Search,Starter,Professional Services,1-49,51.57
+AC00288,2025-02-21,Enterprise,United Kingdom,Outbound,Enterprise,Retail,500+,2044.8
+AC00289,2025-01-31,SMB,United States,Organic Search,Business,Technology,1-49,432.73
+AC00290,2024-12-12,SMB,Canada,Partner,Growth,Financial Services,1-49,161.33
+AC00291,2025-08-13,SMB,Germany,Referral,Starter,Retail,1-49,48.9
+AC00292,2024-07-14,SMB,Germany,Organic Search,Growth,Professional Services,1-49,176.97
+AC00293,2025-11-28,Mid-Market,United States,Paid Search,Growth,Retail,50-499,136.79
+AC00294,2024-08-30,Enterprise,United Kingdom,Content,Business,Technology,500+,801.98
+AC00295,2025-02-02,Mid-Market,United Kingdom,Paid Search,Enterprise,Education,50-499,1367.06
+AC00296,2025-01-15,SMB,United Kingdom,Organic Search,Starter,Technology,1-49,53.23
+AC00297,2025-09-13,SMB,Canada,Organic Search,Starter,Retail,1-49,40.27
+AC00298,2024-11-16,SMB,United States,Referral,Starter,Retail,1-49,47.84
+AC00299,2024-07-27,SMB,India,Outbound,Starter,Technology,1-49,43.01
+AC00300,2024-01-16,Mid-Market,United States,Outbound,Growth,Technology,50-499,159.83
+AC00301,2024-09-22,SMB,Germany,Paid Search,Starter,Healthcare,1-49,46.18
+AC00302,2025-08-27,SMB,United Kingdom,Organic Search,Starter,Retail,1-49,56.21
+AC00303,2024-01-08,Mid-Market,United States,Organic Search,Starter,Technology,50-499,41.73
+AC00304,2025-10-17,Mid-Market,Australia,Referral,Starter,Technology,50-499,51.46
+AC00305,2025-01-31,SMB,United States,Outbound,Business,Education,1-49,532.51
+AC00306,2024-04-12,SMB,Australia,Outbound,Starter,Education,1-49,39.69
+AC00307,2024-08-08,SMB,United Kingdom,Paid Search,Business,Healthcare,1-49,407.28
+AC00308,2025-02-09,SMB,United States,Referral,Starter,Financial Services,1-49,46.0
+AC00309,2024-08-18,SMB,United States,Paid Search,Starter,Technology,1-49,52.63
+AC00310,2024-03-20,SMB,Australia,Referral,Starter,Education,1-49,60.43
+AC00311,2025-05-01,Mid-Market,United States,Referral,Business,Education,50-499,419.59
+AC00312,2025-05-06,Mid-Market,India,Partner,Starter,Professional Services,50-499,54.7
+AC00313,2024-03-27,SMB,Australia,Referral,Growth,Healthcare,1-49,165.65
+AC00314,2024-07-24,SMB,Canada,Content,Starter,Education,1-49,53.96
+AC00315,2024-06-27,SMB,United States,Paid Search,Enterprise,Healthcare,1-49,1547.37
+AC00316,2025-04-27,SMB,Australia,Organic Search,Starter,Professional Services,1-49,60.52
+AC00317,2025-06-17,SMB,India,Organic Search,Growth,Healthcare,1-49,152.84
+AC00318,2025-06-15,SMB,United States,Referral,Business,Education,1-49,587.44
+AC00319,2025-11-17,Mid-Market,United States,Referral,Starter,Technology,50-499,44.99
+AC00320,2025-07-15,SMB,United States,Referral,Starter,Healthcare,1-49,56.98
+AC00321,2024-08-22,SMB,United States,Outbound,Business,Healthcare,1-49,622.97
+AC00322,2024-03-19,SMB,Australia,Paid Search,Starter,Retail,1-49,59.27
+AC00323,2025-03-25,Mid-Market,United Kingdom,Partner,Starter,Technology,50-499,45.9
+AC00324,2025-10-31,SMB,United Kingdom,Outbound,Growth,Technology,1-49,175.93
+AC00325,2025-12-13,SMB,United States,Paid Search,Starter,Education,1-49,41.3
+AC00326,2024-06-17,Mid-Market,United States,Paid Search,Business,Education,50-499,551.38
+AC00327,2024-06-21,SMB,United States,Organic Search,Growth,Retail,1-49,142.14
+AC00328,2024-01-28,SMB,Germany,Paid Search,Growth,Financial Services,1-49,163.36
+AC00329,2024-04-13,Enterprise,Canada,Outbound,Starter,Financial Services,500+,77.55
+AC00330,2025-02-09,SMB,United States,Content,Growth,Healthcare,1-49,119.81
+AC00331,2025-02-03,SMB,Germany,Referral,Growth,Healthcare,1-49,134.71
+AC00332,2024-09-28,SMB,United States,Paid Search,Starter,Financial Services,1-49,40.13
+AC00333,2024-08-14,SMB,United States,Partner,Business,Healthcare,1-49,495.14
+AC00334,2025-08-29,Mid-Market,United States,Outbound,Growth,Financial Services,50-499,175.53
+AC00335,2024-12-02,SMB,India,Paid Search,Business,Financial Services,1-49,564.92
+AC00336,2025-08-13,SMB,Australia,Outbound,Starter,Professional Services,1-49,56.6
+AC00337,2025-12-05,SMB,Canada,Organic Search,Starter,Healthcare,1-49,57.0
+AC00338,2024-08-19,SMB,United States,Organic Search,Business,Education,1-49,482.72
+AC00339,2024-05-28,SMB,United States,Organic Search,Business,Education,1-49,512.83
+AC00340,2025-11-27,SMB,Canada,Organic Search,Growth,Retail,1-49,153.29
+AC00341,2025-04-09,Mid-Market,United States,Outbound,Starter,Financial Services,50-499,41.7
+AC00342,2024-07-31,SMB,India,Paid Search,Business,Retail,1-49,533.51
+AC00343,2025-03-30,SMB,Australia,Paid Search,Starter,Retail,1-49,55.08
+AC00344,2025-01-11,SMB,United Kingdom,Paid Search,Starter,Technology,1-49,52.67
+AC00345,2025-10-23,SMB,Australia,Paid Search,Growth,Professional Services,1-49,169.22
+AC00346,2024-07-06,SMB,India,Paid Search,Starter,Financial Services,1-49,41.82
+AC00347,2025-12-25,SMB,United Kingdom,Organic Search,Starter,Education,1-49,55.99
+AC00348,2025-11-15,SMB,Canada,Partner,Starter,Education,1-49,43.79
+AC00349,2024-05-12,Mid-Market,India,Organic Search,Business,Financial Services,50-499,596.09
+AC00350,2024-04-30,Mid-Market,United States,Outbound,Starter,Professional Services,50-499,44.6
+AC00351,2025-01-24,SMB,India,Organic Search,Growth,Healthcare,1-49,152.19
+AC00352,2024-02-02,SMB,United States,Outbound,Enterprise,Retail,1-49,1527.89
+AC00353,2024-08-06,SMB,Canada,Outbound,Growth,Financial Services,1-49,137.23
+AC00354,2024-11-14,SMB,Germany,Organic Search,Growth,Retail,1-49,143.45
+AC00355,2025-12-09,SMB,Canada,Organic Search,Growth,Financial Services,1-49,131.64
+AC00356,2025-12-26,Mid-Market,United Kingdom,Content,Growth,Education,50-499,157.43
+AC00357,2024-04-20,Mid-Market,Canada,Referral,Growth,Education,50-499,180.42
+AC00358,2025-10-13,Mid-Market,United States,Partner,Enterprise,Financial Services,50-499,1412.77
+AC00359,2024-03-07,SMB,United States,Organic Search,Business,Education,1-49,513.29
+AC00360,2025-07-01,Enterprise,United States,Paid Search,Growth,Professional Services,500+,270.11
+AC00361,2025-09-10,SMB,United Kingdom,Referral,Starter,Healthcare,1-49,49.18
+AC00362,2025-10-13,SMB,United Kingdom,Content,Business,Retail,1-49,585.86
+AC00363,2024-06-12,SMB,United States,Paid Search,Starter,Technology,1-49,49.04
+AC00364,2025-10-15,Enterprise,India,Outbound,Business,Healthcare,500+,1103.76
+AC00365,2024-03-25,SMB,United States,Partner,Starter,Retail,1-49,42.67
+AC00366,2025-01-14,Mid-Market,United Kingdom,Organic Search,Business,Retail,50-499,427.26
+AC00367,2024-12-09,SMB,United Kingdom,Paid Search,Business,Technology,1-49,536.51
+AC00368,2024-08-18,Enterprise,United States,Organic Search,Growth,Healthcare,500+,365.1
+AC00369,2024-01-17,SMB,Australia,Referral,Starter,Healthcare,1-49,42.19
+AC00370,2025-07-18,SMB,United Kingdom,Partner,Business,Technology,1-49,603.56
+AC00371,2024-09-02,Enterprise,United States,Paid Search,Growth,Healthcare,500+,311.02
+AC00372,2025-04-28,SMB,India,Paid Search,Starter,Professional Services,1-49,48.58
+AC00373,2024-10-26,SMB,Germany,Partner,Growth,Technology,1-49,179.17
+AC00374,2024-09-30,SMB,Australia,Referral,Growth,Retail,1-49,179.3
+AC00375,2025-10-09,SMB,Germany,Referral,Growth,Retail,1-49,154.39
+AC00376,2024-03-10,SMB,India,Referral,Starter,Financial Services,1-49,45.3
+AC00377,2025-06-22,SMB,United States,Organic Search,Growth,Technology,1-49,130.73
+AC00378,2025-06-29,SMB,Canada,Partner,Business,Retail,1-49,460.18
+AC00379,2024-10-04,Mid-Market,Canada,Paid Search,Starter,Education,50-499,56.41
+AC00380,2024-07-10,SMB,United States,Paid Search,Growth,Professional Services,1-49,140.96
+AC00381,2024-01-04,SMB,United States,Organic Search,Growth,Financial Services,1-49,165.77
+AC00382,2025-11-15,SMB,United States,Referral,Business,Education,1-49,443.03
+AC00383,2025-11-23,SMB,Canada,Partner,Growth,Financial Services,1-49,151.28
+AC00384,2024-06-25,SMB,Germany,Paid Search,Business,Financial Services,1-49,478.27
+AC00385,2024-01-24,Mid-Market,Australia,Outbound,Starter,Technology,50-499,50.3
+AC00386,2024-03-30,Enterprise,United States,Outbound,Growth,Retail,500+,323.87
+AC00387,2024-02-19,SMB,United States,Organic Search,Enterprise,Education,1-49,1867.64
+AC00388,2025-08-30,SMB,United Kingdom,Partner,Business,Technology,1-49,601.27
+AC00389,2025-10-13,SMB,United Kingdom,Paid Search,Growth,Retail,1-49,165.86
+AC00390,2024-04-22,SMB,India,Content,Growth,Education,1-49,129.51
+AC00391,2025-06-29,SMB,Germany,Organic Search,Growth,Education,1-49,180.82
+AC00392,2024-05-11,SMB,India,Paid Search,Starter,Retail,1-49,58.88
+AC00393,2024-09-25,SMB,Germany,Referral,Business,Financial Services,1-49,598.31
+AC00394,2025-03-14,SMB,India,Paid Search,Business,Education,1-49,506.76
+AC00395,2025-06-10,SMB,United Kingdom,Partner,Growth,Technology,1-49,130.65
+AC00396,2025-10-01,SMB,United States,Referral,Starter,Professional Services,1-49,55.83
+AC00397,2024-02-02,SMB,United States,Organic Search,Starter,Financial Services,1-49,47.77
+AC00398,2024-05-23,SMB,United States,Referral,Starter,Technology,1-49,46.8
+AC00399,2024-07-24,Mid-Market,United States,Content,Business,Technology,50-499,486.95
+AC00400,2024-08-14,SMB,United States,Outbound,Growth,Retail,1-49,156.69
+AC00401,2025-12-30,SMB,India,Referral,Starter,Financial Services,1-49,46.55
+AC00402,2025-07-22,SMB,United States,Paid Search,Growth,Education,1-49,165.46
+AC00403,2024-08-22,Mid-Market,India,Organic Search,Enterprise,Technology,50-499,1636.12
+AC00404,2025-12-11,SMB,Australia,Outbound,Starter,Retail,1-49,50.42
+AC00405,2024-12-30,Mid-Market,Canada,Outbound,Growth,Financial Services,50-499,122.82
+AC00406,2025-01-01,Mid-Market,Canada,Referral,Growth,Professional Services,50-499,182.0
+AC00407,2024-11-13,SMB,United States,Outbound,Starter,Healthcare,1-49,48.28
+AC00408,2024-04-15,Mid-Market,Canada,Organic Search,Growth,Retail,50-499,149.34
+AC00409,2025-11-14,SMB,United States,Partner,Growth,Education,1-49,149.78
+AC00410,2024-01-11,Enterprise,India,Organic Search,Starter,Education,500+,55.09
+AC00411,2024-05-07,SMB,United States,Organic Search,Starter,Education,1-49,54.07
+AC00412,2024-06-16,Mid-Market,United States,Referral,Business,Technology,50-499,402.33
+AC00413,2024-07-23,SMB,Australia,Paid Search,Starter,Retail,1-49,58.46
+AC00414,2024-04-06,SMB,Canada,Content,Growth,Education,1-49,126.07
+AC00415,2024-01-14,SMB,United Kingdom,Paid Search,Growth,Retail,1-49,186.23
+AC00416,2025-05-10,Mid-Market,Canada,Outbound,Business,Education,50-499,540.24
+AC00417,2025-12-09,SMB,United States,Outbound,Business,Healthcare,1-49,414.08
+AC00418,2024-03-30,SMB,Canada,Partner,Business,Retail,1-49,525.5
+AC00419,2024-08-04,Mid-Market,United States,Content,Growth,Technology,50-499,141.41
+AC00420,2025-01-05,Mid-Market,United States,Paid Search,Growth,Financial Services,50-499,183.1
+AC00421,2025-11-09,SMB,United States,Paid Search,Growth,Education,1-49,169.85
+AC00422,2025-05-22,SMB,United States,Organic Search,Growth,Financial Services,1-49,153.2
+AC00423,2025-07-14,SMB,United States,Paid Search,Growth,Professional Services,1-49,148.02
+AC00424,2025-02-28,Mid-Market,United Kingdom,Outbound,Starter,Professional Services,50-499,61.16
+AC00425,2024-10-31,SMB,United States,Referral,Growth,Professional Services,1-49,163.95
+AC00426,2024-05-26,Mid-Market,United States,Paid Search,Growth,Technology,50-499,153.66
+AC00427,2025-09-23,SMB,United Kingdom,Organic Search,Starter,Professional Services,1-49,47.97
+AC00428,2025-08-10,SMB,United States,Referral,Starter,Professional Services,1-49,46.36
+AC00429,2024-01-19,SMB,Canada,Outbound,Business,Financial Services,1-49,557.6
+AC00430,2025-06-06,SMB,India,Paid Search,Growth,Professional Services,1-49,158.62
+AC00431,2024-03-02,Mid-Market,United Kingdom,Outbound,Business,Healthcare,50-499,589.66
+AC00432,2025-06-24,SMB,India,Partner,Growth,Healthcare,1-49,156.32
+AC00433,2025-08-26,SMB,United States,Outbound,Business,Retail,1-49,529.96
+AC00434,2024-04-05,Enterprise,United States,Paid Search,Business,Financial Services,500+,1108.3
+AC00435,2024-11-13,Enterprise,Australia,Partner,Starter,Technology,500+,113.6
+AC00436,2024-03-31,Mid-Market,Australia,Organic Search,Enterprise,Financial Services,50-499,1479.13
+AC00437,2025-02-18,SMB,Germany,Paid Search,Starter,Education,1-49,57.99
+AC00438,2025-11-09,SMB,United States,Outbound,Growth,Professional Services,1-49,141.13
+AC00439,2024-02-29,Mid-Market,Australia,Partner,Business,Education,50-499,554.73
+AC00440,2024-10-17,SMB,United States,Organic Search,Starter,Retail,1-49,58.89
+AC00441,2025-12-12,SMB,United States,Outbound,Growth,Financial Services,1-49,170.77
+AC00442,2024-08-07,Mid-Market,United States,Organic Search,Growth,Technology,50-499,142.17
+AC00443,2024-04-06,SMB,India,Referral,Starter,Technology,1-49,54.77
+AC00444,2024-12-23,SMB,United States,Content,Starter,Healthcare,1-49,43.76
+AC00445,2025-01-06,Enterprise,Germany,Referral,Starter,Financial Services,500+,80.53
+AC00446,2025-04-29,SMB,Canada,Outbound,Starter,Technology,1-49,56.65
+AC00447,2024-08-17,SMB,Australia,Referral,Growth,Education,1-49,173.38
+AC00448,2025-11-29,SMB,Australia,Outbound,Growth,Financial Services,1-49,120.74
+AC00449,2025-01-15,SMB,Germany,Partner,Growth,Retail,1-49,182.75
+AC00450,2024-07-28,SMB,United States,Partner,Growth,Financial Services,1-49,149.1
+AC00451,2025-12-02,Mid-Market,United States,Organic Search,Starter,Education,50-499,59.16
+AC00452,2025-11-07,Mid-Market,United Kingdom,Outbound,Starter,Professional Services,50-499,56.58
+AC00453,2024-12-30,SMB,United States,Organic Search,Business,Financial Services,1-49,601.44
+AC00454,2024-01-19,SMB,United States,Content,Business,Education,1-49,586.33
+AC00455,2025-03-12,Mid-Market,United States,Organic Search,Growth,Technology,50-499,184.51
+AC00456,2025-02-09,SMB,United States,Organic Search,Starter,Healthcare,1-49,53.07
+AC00457,2024-04-18,SMB,United States,Outbound,Business,Healthcare,1-49,450.23
+AC00458,2025-04-08,SMB,United States,Paid Search,Business,Education,1-49,486.68
+AC00459,2025-09-06,Mid-Market,India,Paid Search,Growth,Education,50-499,169.61
+AC00460,2024-03-18,SMB,United States,Outbound,Starter,Retail,1-49,42.66
+AC00461,2025-06-12,Mid-Market,India,Organic Search,Starter,Professional Services,50-499,59.7
+AC00462,2024-04-12,SMB,India,Organic Search,Growth,Professional Services,1-49,132.96
+AC00463,2025-07-01,SMB,United States,Referral,Business,Technology,1-49,595.9
+AC00464,2024-11-02,SMB,Australia,Paid Search,Growth,Healthcare,1-49,151.63
+AC00465,2024-01-05,SMB,Canada,Organic Search,Starter,Financial Services,1-49,57.74
+AC00466,2025-12-07,SMB,Canada,Organic Search,Growth,Technology,1-49,183.45
+AC00467,2024-05-01,SMB,United States,Paid Search,Business,Education,1-49,493.99
+AC00468,2025-03-11,SMB,United States,Paid Search,Growth,Healthcare,1-49,165.91
+AC00469,2024-05-12,SMB,United States,Organic Search,Business,Professional Services,1-49,450.11
+AC00470,2025-11-13,SMB,Canada,Partner,Growth,Professional Services,1-49,172.89
+AC00471,2025-06-23,SMB,India,Partner,Starter,Professional Services,1-49,57.28
+AC00472,2025-08-10,Enterprise,Canada,Organic Search,Growth,Education,500+,339.57
+AC00473,2024-11-11,SMB,Australia,Paid Search,Growth,Professional Services,1-49,120.82
+AC00474,2024-12-07,Mid-Market,India,Outbound,Enterprise,Education,50-499,1490.07
+AC00475,2025-04-08,Enterprise,Canada,Referral,Growth,Retail,500+,362.2
+AC00476,2025-07-27,SMB,United States,Paid Search,Growth,Technology,1-49,174.08
+AC00477,2025-09-11,SMB,Germany,Referral,Growth,Technology,1-49,136.71
+AC00478,2024-01-14,Mid-Market,United States,Organic Search,Growth,Retail,50-499,182.47
+AC00479,2025-04-30,SMB,United States,Outbound,Growth,Retail,1-49,184.36
+AC00480,2024-03-20,SMB,United Kingdom,Content,Business,Education,1-49,603.28
+AC00481,2024-07-29,SMB,India,Content,Growth,Retail,1-49,159.4
+AC00482,2025-08-29,SMB,United States,Organic Search,Growth,Technology,1-49,137.13
+AC00483,2024-07-02,SMB,United Kingdom,Paid Search,Growth,Professional Services,1-49,173.33
+AC00484,2025-08-05,Enterprise,United States,Organic Search,Starter,Healthcare,500+,97.19
+AC00485,2024-12-04,Enterprise,United States,Paid Search,Growth,Retail,500+,293.99
+AC00486,2024-06-19,SMB,United States,Paid Search,Growth,Education,1-49,144.49
+AC00487,2024-09-01,Mid-Market,Australia,Partner,Growth,Financial Services,50-499,123.14
+AC00488,2025-01-22,SMB,Germany,Organic Search,Business,Retail,1-49,623.39
+AC00489,2025-07-13,Mid-Market,United States,Content,Business,Healthcare,50-499,587.43
+AC00490,2025-03-18,SMB,United States,Organic Search,Business,Education,1-49,448.94
+AC00491,2025-11-13,Enterprise,United States,Organic Search,Growth,Professional Services,500+,300.33
+AC00492,2025-09-26,Mid-Market,United States,Outbound,Starter,Healthcare,50-499,39.22
+AC00493,2025-07-04,SMB,United Kingdom,Outbound,Business,Professional Services,1-49,524.46
+AC00494,2025-03-16,SMB,Canada,Paid Search,Growth,Healthcare,1-49,143.53
+AC00495,2024-07-30,Mid-Market,Canada,Referral,Growth,Education,50-499,144.77
+AC00496,2024-10-28,SMB,United States,Organic Search,Growth,Technology,1-49,135.6
+AC00497,2024-03-27,SMB,United Kingdom,Organic Search,Business,Professional Services,1-49,460.92
+AC00498,2024-09-30,Mid-Market,United States,Referral,Starter,Technology,50-499,49.23
+AC00499,2025-11-08,SMB,United States,Paid Search,Growth,Technology,1-49,135.84
+AC00500,2024-11-07,SMB,India,Partner,Starter,Technology,1-49,49.49
+AC00501,2024-03-24,SMB,Australia,Organic Search,Growth,Education,1-49,157.91
+AC00502,2025-04-21,SMB,India,Partner,Growth,Financial Services,1-49,166.88
+AC00503,2025-12-04,Enterprise,India,Outbound,Growth,Retail,500+,294.95
+AC00504,2025-09-26,SMB,Canada,Organic Search,Growth,Financial Services,1-49,135.43
+AC00505,2024-07-19,SMB,India,Organic Search,Business,Education,1-49,408.0
+AC00506,2024-11-27,SMB,United Kingdom,Paid Search,Business,Education,1-49,586.18
+AC00507,2025-01-23,Enterprise,United States,Outbound,Growth,Education,500+,249.76
+AC00508,2024-06-30,SMB,United States,Partner,Enterprise,Professional Services,1-49,1859.51
+AC00509,2024-07-15,Mid-Market,United States,Outbound,Growth,Healthcare,50-499,183.55
+AC00510,2024-06-22,Mid-Market,United States,Paid Search,Business,Healthcare,50-499,541.52
+AC00511,2025-12-28,Mid-Market,United States,Organic Search,Starter,Healthcare,50-499,58.92
+AC00512,2025-06-29,Enterprise,Australia,Referral,Starter,Education,500+,57.7
+AC00513,2025-09-06,Mid-Market,Germany,Organic Search,Starter,Technology,50-499,56.56
+AC00514,2025-08-19,Enterprise,United Kingdom,Outbound,Starter,Education,500+,113.2
+AC00515,2025-12-02,SMB,United States,Organic Search,Growth,Education,1-49,172.59
+AC00516,2024-03-17,Mid-Market,Australia,Paid Search,Starter,Technology,50-499,48.37
+AC00517,2025-10-06,SMB,United States,Referral,Growth,Retail,1-49,144.53
+AC00518,2024-02-18,SMB,United States,Referral,Starter,Financial Services,1-49,45.63
+AC00519,2024-12-13,Mid-Market,United States,Partner,Starter,Technology,50-499,47.29
+AC00520,2025-03-10,Enterprise,United States,Paid Search,Enterprise,Technology,500+,3099.59
+AC00521,2024-09-18,Mid-Market,United States,Content,Growth,Education,50-499,166.24
+AC00522,2024-04-16,SMB,Germany,Outbound,Enterprise,Professional Services,1-49,1367.76
+AC00523,2024-05-20,SMB,Australia,Outbound,Growth,Education,1-49,166.91
+AC00524,2025-08-25,SMB,Canada,Partner,Starter,Financial Services,1-49,47.57
+AC00525,2024-08-20,SMB,United States,Partner,Growth,Retail,1-49,156.6
+AC00526,2024-08-14,SMB,Germany,Partner,Growth,Retail,1-49,144.03
+AC00527,2025-11-05,SMB,Canada,Paid Search,Starter,Retail,1-49,50.7
+AC00528,2024-04-15,SMB,United States,Paid Search,Business,Retail,1-49,563.08
+AC00529,2025-10-31,Mid-Market,Canada,Referral,Growth,Retail,50-499,168.22
+AC00530,2025-11-04,SMB,United Kingdom,Organic Search,Business,Healthcare,1-49,568.33
+AC00531,2025-03-13,Enterprise,United Kingdom,Organic Search,Growth,Financial Services,500+,268.24
+AC00532,2024-05-01,SMB,United States,Outbound,Growth,Financial Services,1-49,165.5
+AC00533,2024-04-23,SMB,United Kingdom,Organic Search,Starter,Financial Services,1-49,44.46
+AC00534,2024-07-27,SMB,United States,Referral,Enterprise,Technology,1-49,1521.25
+AC00535,2025-02-26,SMB,United States,Partner,Growth,Professional Services,1-49,158.3
+AC00536,2024-04-22,Enterprise,United States,Organic Search,Starter,Education,500+,115.83
+AC00537,2024-11-29,SMB,India,Content,Starter,Healthcare,1-49,59.31
+AC00538,2024-03-25,SMB,United States,Organic Search,Growth,Retail,1-49,139.63
+AC00539,2025-01-29,Enterprise,United States,Content,Enterprise,Professional Services,500+,3684.05
+AC00540,2024-01-16,Enterprise,United States,Outbound,Business,Technology,500+,1083.57
+AC00541,2025-06-02,SMB,India,Paid Search,Business,Professional Services,1-49,523.13
+AC00542,2024-02-10,SMB,United Kingdom,Organic Search,Enterprise,Retail,1-49,1757.79
+AC00543,2024-05-22,SMB,India,Paid Search,Business,Retail,1-49,561.58
+AC00544,2024-05-07,SMB,United States,Paid Search,Starter,Healthcare,1-49,58.23
+AC00545,2025-08-30,SMB,United States,Paid Search,Growth,Professional Services,1-49,173.84
+AC00546,2024-02-09,SMB,United Kingdom,Content,Starter,Professional Services,1-49,45.29
+AC00547,2024-11-09,Mid-Market,United States,Organic Search,Starter,Financial Services,50-499,61.09
+AC00548,2025-03-08,SMB,Germany,Outbound,Growth,Retail,1-49,182.03
+AC00549,2025-01-12,SMB,Germany,Organic Search,Starter,Professional Services,1-49,48.69
+AC00550,2025-05-12,SMB,United Kingdom,Content,Enterprise,Healthcare,1-49,1231.05
+AC00551,2025-08-10,Mid-Market,India,Organic Search,Enterprise,Healthcare,50-499,1403.92
+AC00552,2024-10-14,SMB,United Kingdom,Paid Search,Growth,Healthcare,1-49,175.26
+AC00553,2025-08-28,Mid-Market,United States,Referral,Business,Professional Services,50-499,612.72
+AC00554,2024-08-20,Enterprise,United Kingdom,Organic Search,Growth,Education,500+,169.04
+AC00555,2025-12-20,SMB,United States,Outbound,Starter,Professional Services,1-49,47.95
+AC00556,2025-01-03,SMB,Germany,Paid Search,Starter,Financial Services,1-49,40.45
+AC00557,2025-06-22,SMB,United States,Referral,Starter,Retail,1-49,50.61
+AC00558,2025-10-01,SMB,United States,Referral,Starter,Retail,1-49,47.5
+AC00559,2025-08-02,Enterprise,United Kingdom,Partner,Starter,Retail,500+,75.31
+AC00560,2025-09-14,SMB,United States,Organic Search,Starter,Retail,1-49,41.53
+AC00561,2025-01-27,Mid-Market,United States,Organic Search,Starter,Healthcare,50-499,42.57
+AC00562,2024-02-01,SMB,Canada,Organic Search,Business,Retail,1-49,445.42
+AC00563,2024-12-26,SMB,United States,Paid Search,Starter,Technology,1-49,55.82
+AC00564,2024-05-12,SMB,United Kingdom,Organic Search,Starter,Healthcare,1-49,47.62
+AC00565,2025-10-11,SMB,United States,Content,Growth,Professional Services,1-49,148.5
+AC00566,2024-06-22,Mid-Market,United States,Referral,Growth,Technology,50-499,159.32
+AC00567,2024-06-15,SMB,United States,Partner,Growth,Financial Services,1-49,183.58
+AC00568,2024-07-01,SMB,Australia,Paid Search,Starter,Professional Services,1-49,55.88
+AC00569,2025-04-14,Mid-Market,India,Paid Search,Growth,Healthcare,50-499,162.5
+AC00570,2025-02-21,SMB,United States,Referral,Growth,Professional Services,1-49,169.07
+AC00571,2025-11-24,Enterprise,India,Paid Search,Growth,Retail,500+,345.24
+AC00572,2024-10-31,SMB,United Kingdom,Paid Search,Growth,Retail,1-49,165.48
+AC00573,2024-07-25,SMB,Canada,Referral,Growth,Technology,1-49,152.48
+AC00574,2024-02-06,SMB,Australia,Referral,Growth,Financial Services,1-49,157.21
+AC00575,2024-01-06,SMB,Australia,Content,Starter,Professional Services,1-49,49.38
+AC00576,2024-09-30,SMB,Germany,Organic Search,Growth,Healthcare,1-49,145.68
+AC00577,2025-11-07,SMB,United Kingdom,Referral,Starter,Healthcare,1-49,45.17
+AC00578,2025-01-17,Enterprise,United Kingdom,Organic Search,Starter,Retail,500+,99.47
+AC00579,2025-10-15,SMB,United States,Paid Search,Growth,Healthcare,1-49,147.93
+AC00580,2024-03-15,SMB,United States,Outbound,Starter,Healthcare,1-49,51.98
+AC00581,2024-03-09,SMB,Canada,Organic Search,Starter,Technology,1-49,50.22
+AC00582,2025-09-01,SMB,United States,Referral,Growth,Education,1-49,126.44
+AC00583,2024-03-19,SMB,United States,Paid Search,Growth,Technology,1-49,142.0
+AC00584,2024-02-07,SMB,United States,Organic Search,Business,Retail,1-49,483.67
+AC00585,2024-10-22,SMB,United States,Content,Enterprise,Retail,1-49,1676.06
+AC00586,2025-11-07,SMB,Canada,Paid Search,Enterprise,Retail,1-49,1423.75
+AC00587,2025-05-18,Enterprise,Canada,Outbound,Growth,Technology,500+,278.1
+AC00588,2024-03-13,SMB,United Kingdom,Paid Search,Starter,Education,1-49,41.06
+AC00589,2025-09-03,Mid-Market,United States,Content,Growth,Retail,50-499,152.52
+AC00590,2025-09-08,SMB,United Kingdom,Paid Search,Growth,Technology,1-49,131.84
+AC00591,2025-08-08,SMB,United States,Paid Search,Growth,Technology,1-49,152.36
+AC00592,2025-10-21,Mid-Market,Australia,Outbound,Starter,Healthcare,50-499,51.86
+AC00593,2024-06-24,SMB,United Kingdom,Paid Search,Starter,Healthcare,1-49,59.78
+AC00594,2025-12-17,Mid-Market,United Kingdom,Paid Search,Starter,Healthcare,50-499,53.66
+AC00595,2024-08-22,SMB,United Kingdom,Content,Starter,Education,1-49,39.88
+AC00596,2025-08-09,SMB,India,Referral,Starter,Education,1-49,47.6
+AC00597,2025-02-27,Mid-Market,Australia,Partner,Enterprise,Financial Services,50-499,1734.43
+AC00598,2025-07-23,SMB,United Kingdom,Partner,Starter,Financial Services,1-49,44.95
+AC00599,2025-04-03,SMB,United Kingdom,Outbound,Growth,Financial Services,1-49,181.22
+AC00600,2025-04-14,Mid-Market,United States,Outbound,Enterprise,Education,50-499,1556.04
+AC00601,2025-03-26,Mid-Market,India,Referral,Growth,Retail,50-499,125.4
+AC00602,2025-07-23,Enterprise,United States,Paid Search,Growth,Healthcare,500+,258.66
+AC00603,2025-06-24,SMB,United States,Organic Search,Growth,Healthcare,1-49,179.97
+AC00604,2024-04-08,SMB,India,Partner,Starter,Professional Services,1-49,61.06
+AC00605,2025-08-26,Mid-Market,Australia,Outbound,Growth,Education,50-499,177.07
+AC00606,2025-01-26,SMB,United States,Referral,Business,Healthcare,1-49,471.21
+AC00607,2024-08-24,Mid-Market,United States,Organic Search,Business,Healthcare,50-499,571.84
+AC00608,2025-01-10,SMB,United States,Paid Search,Business,Financial Services,1-49,449.1
+AC00609,2025-12-07,SMB,United Kingdom,Referral,Enterprise,Education,1-49,1458.58
+AC00610,2025-09-18,Mid-Market,United States,Outbound,Growth,Financial Services,50-499,165.95
+AC00611,2025-09-01,SMB,India,Organic Search,Business,Financial Services,1-49,616.77
+AC00612,2024-12-04,SMB,India,Partner,Growth,Education,1-49,148.65
+AC00613,2025-07-27,SMB,United Kingdom,Outbound,Growth,Professional Services,1-49,152.45
+AC00614,2024-10-08,Mid-Market,Canada,Content,Business,Professional Services,50-499,448.64
+AC00615,2025-05-16,Mid-Market,United States,Organic Search,Business,Professional Services,50-499,489.74
+AC00616,2025-04-12,SMB,United States,Content,Business,Education,1-49,413.35
+AC00617,2024-07-01,SMB,Australia,Partner,Starter,Financial Services,1-49,58.13
+AC00618,2024-07-13,Enterprise,United States,Outbound,Growth,Financial Services,500+,275.11
+AC00619,2024-02-14,SMB,United States,Organic Search,Starter,Education,1-49,54.27
+AC00620,2024-04-12,SMB,United States,Referral,Growth,Education,1-49,137.52
+AC00621,2024-11-12,SMB,United States,Partner,Business,Financial Services,1-49,506.11
+AC00622,2024-12-15,SMB,United Kingdom,Paid Search,Business,Education,1-49,462.42
+AC00623,2024-04-30,Mid-Market,Australia,Paid Search,Growth,Technology,50-499,146.02
+AC00624,2024-10-31,Mid-Market,Germany,Referral,Growth,Healthcare,50-499,155.86
+AC00625,2025-03-17,Mid-Market,Canada,Referral,Starter,Retail,50-499,53.33
+AC00626,2024-06-19,SMB,Germany,Organic Search,Starter,Healthcare,1-49,59.93
+AC00627,2024-09-04,SMB,United Kingdom,Paid Search,Starter,Healthcare,1-49,46.53
+AC00628,2024-09-25,SMB,Germany,Organic Search,Business,Professional Services,1-49,530.53
+AC00629,2025-01-04,SMB,United Kingdom,Content,Starter,Professional Services,1-49,59.08
+AC00630,2024-09-24,SMB,United States,Content,Enterprise,Technology,1-49,1394.98
+AC00631,2025-06-22,SMB,India,Paid Search,Starter,Professional Services,1-49,58.27
+AC00632,2024-08-27,SMB,United States,Organic Search,Business,Education,1-49,614.22
+AC00633,2024-11-13,SMB,United States,Organic Search,Growth,Healthcare,1-49,176.02
+AC00634,2024-10-04,Mid-Market,United States,Referral,Growth,Financial Services,50-499,157.41
+AC00635,2024-05-13,SMB,United States,Outbound,Growth,Financial Services,1-49,167.62
+AC00636,2025-05-16,SMB,United States,Referral,Business,Financial Services,1-49,507.22
+AC00637,2024-06-21,Mid-Market,United Kingdom,Organic Search,Business,Professional Services,50-499,533.31
+AC00638,2024-08-05,Mid-Market,India,Organic Search,Growth,Retail,50-499,184.54
+AC00639,2025-08-02,Mid-Market,United States,Organic Search,Starter,Technology,50-499,44.74
+AC00640,2025-11-24,SMB,United Kingdom,Outbound,Starter,Technology,1-49,56.68
+AC00641,2025-05-05,Mid-Market,United States,Partner,Business,Professional Services,50-499,512.87
+AC00642,2025-10-31,SMB,Germany,Referral,Growth,Professional Services,1-49,131.06
+AC00643,2025-09-16,SMB,United States,Paid Search,Growth,Technology,1-49,162.35
+AC00644,2024-12-17,SMB,United States,Content,Growth,Financial Services,1-49,172.33
+AC00645,2025-07-17,SMB,United Kingdom,Paid Search,Growth,Healthcare,1-49,157.34
+AC00646,2024-08-28,SMB,Canada,Outbound,Business,Healthcare,1-49,587.25
+AC00647,2024-12-02,SMB,Germany,Content,Business,Healthcare,1-49,481.36
+AC00648,2025-01-26,Mid-Market,United Kingdom,Referral,Business,Financial Services,50-499,604.39
+AC00649,2025-12-03,SMB,Australia,Content,Business,Technology,1-49,544.78
+AC00650,2025-09-12,SMB,United States,Paid Search,Business,Retail,1-49,579.55
+AC00651,2024-12-23,SMB,United States,Partner,Growth,Professional Services,1-49,137.5
+AC00652,2025-04-22,SMB,United States,Organic Search,Enterprise,Healthcare,1-49,1500.14
+AC00653,2024-05-27,SMB,United States,Referral,Starter,Healthcare,1-49,59.26
+AC00654,2025-08-11,SMB,United States,Organic Search,Growth,Education,1-49,122.61
+AC00655,2025-02-08,SMB,United Kingdom,Organic Search,Business,Healthcare,1-49,489.91
+AC00656,2025-01-24,Mid-Market,United States,Organic Search,Growth,Professional Services,50-499,171.52
+AC00657,2025-07-14,Enterprise,United Kingdom,Paid Search,Starter,Healthcare,500+,118.28
+AC00658,2025-04-07,SMB,United Kingdom,Referral,Growth,Financial Services,1-49,176.3
+AC00659,2024-02-22,SMB,Canada,Referral,Growth,Healthcare,1-49,168.78
+AC00660,2024-07-29,Mid-Market,Canada,Paid Search,Business,Healthcare,50-499,611.87
+AC00661,2024-05-09,Enterprise,United States,Content,Growth,Professional Services,500+,174.73
+AC00662,2025-06-21,SMB,United States,Content,Starter,Technology,1-49,52.97
+AC00663,2024-01-26,Mid-Market,United Kingdom,Organic Search,Growth,Professional Services,50-499,176.04
+AC00664,2024-05-27,Mid-Market,United Kingdom,Paid Search,Growth,Technology,50-499,166.25
+AC00665,2025-03-12,Mid-Market,United States,Partner,Starter,Retail,50-499,41.45
+AC00666,2025-05-22,SMB,United States,Outbound,Growth,Financial Services,1-49,143.81
+AC00667,2025-01-02,SMB,Canada,Paid Search,Growth,Retail,1-49,156.25
+AC00668,2025-09-21,SMB,Canada,Outbound,Starter,Healthcare,1-49,55.84
+AC00669,2025-11-02,SMB,United States,Organic Search,Growth,Financial Services,1-49,155.65
+AC00670,2024-04-06,SMB,United Kingdom,Paid Search,Growth,Education,1-49,171.33
+AC00671,2025-11-27,SMB,India,Outbound,Business,Healthcare,1-49,587.29
+AC00672,2025-03-25,SMB,United States,Partner,Growth,Education,1-49,136.98
+AC00673,2025-04-10,SMB,Germany,Outbound,Starter,Professional Services,1-49,52.78
+AC00674,2024-03-10,Mid-Market,United States,Organic Search,Enterprise,Retail,50-499,1575.0
+AC00675,2025-03-30,SMB,United Kingdom,Organic Search,Growth,Retail,1-49,134.44
+AC00676,2025-06-14,SMB,United Kingdom,Organic Search,Starter,Education,1-49,50.0
+AC00677,2025-02-28,Mid-Market,United States,Organic Search,Business,Retail,50-499,522.38
+AC00678,2024-03-02,Mid-Market,India,Organic Search,Starter,Financial Services,50-499,57.22
+AC00679,2025-01-17,Enterprise,United Kingdom,Referral,Business,Professional Services,500+,1093.81
+AC00680,2025-11-15,Mid-Market,India,Referral,Business,Professional Services,50-499,417.37
+AC00681,2025-06-12,Mid-Market,United States,Partner,Enterprise,Education,50-499,1527.91
+AC00682,2024-04-10,SMB,Germany,Paid Search,Enterprise,Education,1-49,1764.44
+AC00683,2025-12-02,SMB,India,Organic Search,Starter,Education,1-49,51.8
+AC00684,2025-12-01,SMB,United Kingdom,Partner,Business,Professional Services,1-49,470.8
+AC00685,2024-05-03,SMB,United States,Organic Search,Starter,Technology,1-49,59.51
+AC00686,2025-08-08,Enterprise,Canada,Outbound,Growth,Professional Services,500+,243.5
+AC00687,2024-10-24,SMB,United Kingdom,Organic Search,Growth,Retail,1-49,141.12
+AC00688,2025-03-09,SMB,India,Referral,Starter,Retail,1-49,48.84
+AC00689,2024-11-21,SMB,United Kingdom,Content,Starter,Financial Services,1-49,55.47
+AC00690,2025-07-26,SMB,United States,Referral,Starter,Financial Services,1-49,57.63
+AC00691,2025-12-29,SMB,United States,Partner,Starter,Education,1-49,40.49
+AC00692,2025-08-04,SMB,Canada,Partner,Starter,Technology,1-49,56.66
+AC00693,2025-11-11,Enterprise,India,Organic Search,Business,Technology,500+,1082.48
+AC00694,2025-11-22,SMB,United States,Partner,Growth,Retail,1-49,179.19
+AC00695,2024-03-06,Mid-Market,Australia,Content,Business,Healthcare,50-499,601.39
+AC00696,2024-07-04,Mid-Market,India,Content,Business,Education,50-499,573.79
+AC00697,2025-06-11,SMB,United States,Referral,Business,Professional Services,1-49,441.91
+AC00698,2025-03-07,SMB,United States,Paid Search,Growth,Technology,1-49,140.25
+AC00699,2024-02-06,Mid-Market,Canada,Outbound,Business,Professional Services,50-499,609.45
+AC00700,2024-03-10,SMB,Canada,Referral,Business,Education,1-49,533.52
+AC00701,2025-01-15,Mid-Market,United States,Paid Search,Business,Financial Services,50-499,520.18
+AC00702,2025-03-26,SMB,Germany,Organic Search,Business,Financial Services,1-49,604.82
+AC00703,2024-05-02,Mid-Market,United Kingdom,Organic Search,Growth,Healthcare,50-499,177.82
+AC00704,2024-05-05,Mid-Market,India,Referral,Growth,Technology,50-499,167.98
+AC00705,2024-04-04,SMB,Germany,Organic Search,Business,Financial Services,1-49,597.31
+AC00706,2025-02-16,SMB,Germany,Organic Search,Growth,Technology,1-49,126.83
+AC00707,2024-01-06,Enterprise,United Kingdom,Organic Search,Business,Professional Services,500+,917.54
+AC00708,2025-02-22,SMB,United States,Content,Starter,Financial Services,1-49,60.49
+AC00709,2024-12-13,SMB,United Kingdom,Organic Search,Starter,Healthcare,1-49,40.28
+AC00710,2024-12-06,SMB,United States,Organic Search,Growth,Professional Services,1-49,134.16
+AC00711,2025-05-11,SMB,Canada,Referral,Starter,Healthcare,1-49,56.71
+AC00712,2025-01-17,Mid-Market,United States,Paid Search,Enterprise,Technology,50-499,1550.0
+AC00713,2025-06-15,Mid-Market,United Kingdom,Content,Starter,Professional Services,50-499,41.11
+AC00714,2025-07-12,SMB,United States,Content,Business,Financial Services,1-49,459.37
+AC00715,2025-11-03,Mid-Market,United States,Paid Search,Starter,Professional Services,50-499,46.35
+AC00716,2025-08-07,SMB,United States,Referral,Enterprise,Financial Services,1-49,1415.77
+AC00717,2025-01-13,SMB,Canada,Paid Search,Growth,Healthcare,1-49,178.05
+AC00718,2024-12-25,SMB,Germany,Organic Search,Starter,Healthcare,1-49,53.8
+AC00719,2024-06-21,Enterprise,United States,Paid Search,Starter,Education,500+,97.64
+AC00720,2025-03-14,SMB,Germany,Organic Search,Growth,Healthcare,1-49,120.11
+AC00721,2024-04-11,SMB,Germany,Organic Search,Enterprise,Technology,1-49,1487.58
+AC00722,2025-11-11,SMB,United States,Referral,Enterprise,Financial Services,1-49,1413.59
+AC00723,2025-09-09,Mid-Market,Canada,Organic Search,Starter,Retail,50-499,57.98
+AC00724,2024-03-28,SMB,United Kingdom,Organic Search,Growth,Healthcare,1-49,183.16
+AC00725,2025-07-28,SMB,United States,Referral,Starter,Healthcare,1-49,48.53
+AC00726,2024-03-26,Mid-Market,United Kingdom,Referral,Growth,Healthcare,50-499,184.44
+AC00727,2025-06-11,SMB,United States,Organic Search,Growth,Retail,1-49,120.16
+AC00728,2024-03-05,SMB,Germany,Organic Search,Starter,Financial Services,1-49,46.38
+AC00729,2024-12-22,SMB,India,Organic Search,Growth,Professional Services,1-49,171.16
+AC00730,2025-04-25,SMB,Germany,Organic Search,Business,Healthcare,1-49,480.06
+AC00731,2025-06-16,SMB,United Kingdom,Outbound,Starter,Healthcare,1-49,59.51
+AC00732,2024-11-02,Mid-Market,United Kingdom,Content,Starter,Healthcare,50-499,44.02
+AC00733,2025-11-04,SMB,India,Paid Search,Starter,Technology,1-49,56.74
+AC00734,2025-07-20,Mid-Market,United States,Paid Search,Starter,Retail,50-499,43.65
+AC00735,2024-06-01,Enterprise,United States,Outbound,Starter,Technology,500+,102.94
+AC00736,2025-05-05,SMB,United Kingdom,Partner,Growth,Healthcare,1-49,149.09
+AC00737,2025-06-18,SMB,United States,Organic Search,Starter,Education,1-49,60.04
+AC00738,2024-08-31,Mid-Market,United States,Organic Search,Business,Healthcare,50-499,530.66
+AC00739,2025-06-23,SMB,United States,Paid Search,Business,Education,1-49,541.8
+AC00740,2025-10-18,Mid-Market,United Kingdom,Referral,Enterprise,Retail,50-499,1205.77
+AC00741,2025-08-20,Mid-Market,United States,Organic Search,Growth,Professional Services,50-499,123.0
+AC00742,2025-07-11,SMB,United States,Paid Search,Starter,Retail,1-49,40.68
+AC00743,2025-04-08,SMB,United States,Paid Search,Starter,Professional Services,1-49,57.27
+AC00744,2024-07-16,SMB,United States,Paid Search,Starter,Education,1-49,44.42
+AC00745,2025-08-04,SMB,Germany,Referral,Enterprise,Education,1-49,1421.02
+AC00746,2024-09-23,SMB,United States,Partner,Enterprise,Retail,1-49,1610.64
+AC00747,2025-01-24,SMB,Canada,Referral,Growth,Education,1-49,158.35
+AC00748,2024-08-17,Mid-Market,Australia,Organic Search,Starter,Technology,50-499,48.25
+AC00749,2024-08-16,Mid-Market,United States,Organic Search,Growth,Technology,50-499,119.49
+AC00750,2024-04-25,Mid-Market,Germany,Outbound,Starter,Professional Services,50-499,49.11
+AC00751,2025-12-03,SMB,Canada,Referral,Enterprise,Retail,1-49,1697.61
+AC00752,2024-04-18,SMB,United Kingdom,Organic Search,Starter,Professional Services,1-49,44.39
+AC00753,2024-03-04,SMB,United States,Paid Search,Growth,Healthcare,1-49,166.7
+AC00754,2025-11-15,SMB,United States,Outbound,Growth,Education,1-49,120.22
+AC00755,2025-02-09,Enterprise,India,Outbound,Starter,Retail,500+,90.13
+AC00756,2024-11-16,SMB,Germany,Outbound,Growth,Retail,1-49,182.9
+AC00757,2025-06-23,SMB,India,Partner,Business,Technology,1-49,399.75
+AC00758,2024-10-07,Mid-Market,India,Paid Search,Starter,Professional Services,50-499,49.29
+AC00759,2024-04-03,SMB,United States,Paid Search,Growth,Education,1-49,146.95
+AC00760,2025-06-17,SMB,Germany,Organic Search,Growth,Education,1-49,175.65
+AC00761,2024-05-08,SMB,United Kingdom,Partner,Starter,Technology,1-49,51.12
+AC00762,2025-02-08,SMB,Germany,Referral,Starter,Technology,1-49,52.68
+AC00763,2025-11-24,Mid-Market,United States,Organic Search,Starter,Education,50-499,43.67
+AC00764,2025-11-15,SMB,United States,Content,Starter,Professional Services,1-49,40.9
+AC00765,2024-09-20,Mid-Market,Australia,Paid Search,Growth,Healthcare,50-499,165.62
+AC00766,2025-07-24,Mid-Market,Germany,Organic Search,Business,Education,50-499,538.57
+AC00767,2025-03-23,Mid-Market,Canada,Paid Search,Business,Education,50-499,586.1
+AC00768,2024-12-16,SMB,United States,Outbound,Enterprise,Healthcare,1-49,1768.98
+AC00769,2024-04-12,SMB,United States,Content,Growth,Retail,1-49,161.51
+AC00770,2024-10-02,Mid-Market,India,Referral,Business,Education,50-499,520.09
+AC00771,2025-04-21,SMB,United Kingdom,Content,Growth,Education,1-49,180.48
+AC00772,2025-12-22,SMB,United Kingdom,Outbound,Starter,Financial Services,1-49,56.87
+AC00773,2024-01-04,Mid-Market,United Kingdom,Outbound,Starter,Healthcare,50-499,58.66
+AC00774,2025-06-08,SMB,United Kingdom,Outbound,Growth,Financial Services,1-49,185.97
+AC00775,2025-09-10,Mid-Market,United Kingdom,Paid Search,Business,Education,50-499,489.81
+AC00776,2025-11-26,Enterprise,United Kingdom,Outbound,Growth,Technology,500+,307.62
+AC00777,2024-11-05,Mid-Market,Germany,Referral,Starter,Professional Services,50-499,54.37
+AC00778,2024-03-27,SMB,India,Outbound,Enterprise,Education,1-49,1316.67
+AC00779,2024-07-17,Mid-Market,India,Organic Search,Starter,Technology,50-499,53.24
+AC00780,2025-09-13,SMB,United Kingdom,Outbound,Enterprise,Education,1-49,1487.97
+AC00781,2025-10-03,Mid-Market,United Kingdom,Content,Business,Retail,50-499,500.39
+AC00782,2025-04-10,Mid-Market,Australia,Paid Search,Business,Professional Services,50-499,439.65
+AC00783,2024-03-30,Mid-Market,Germany,Content,Business,Healthcare,50-499,566.43
+AC00784,2024-03-30,SMB,United Kingdom,Paid Search,Starter,Financial Services,1-49,54.59
+AC00785,2024-12-15,SMB,Canada,Organic Search,Growth,Financial Services,1-49,154.89
+AC00786,2025-03-06,SMB,Australia,Organic Search,Business,Retail,1-49,434.39
+AC00787,2024-01-24,SMB,Canada,Outbound,Business,Technology,1-49,524.24
+AC00788,2025-05-16,SMB,Australia,Referral,Starter,Financial Services,1-49,41.41
+AC00789,2025-02-02,SMB,United States,Paid Search,Starter,Financial Services,1-49,46.68
+AC00790,2024-01-09,SMB,United Kingdom,Partner,Starter,Healthcare,1-49,47.41
+AC00791,2024-03-10,Mid-Market,United Kingdom,Paid Search,Growth,Healthcare,50-499,178.43
+AC00792,2024-11-28,Mid-Market,United States,Referral,Growth,Healthcare,50-499,147.06
+AC00793,2025-06-12,SMB,Germany,Outbound,Business,Technology,1-49,533.59
+AC00794,2025-08-26,Mid-Market,Canada,Partner,Business,Technology,50-499,595.63
+AC00795,2024-11-11,Mid-Market,United States,Outbound,Growth,Technology,50-499,147.75
+AC00796,2024-08-03,SMB,Germany,Referral,Starter,Financial Services,1-49,58.69
+AC00797,2025-12-08,SMB,Australia,Content,Growth,Technology,1-49,128.35
+AC00798,2024-12-01,Mid-Market,Australia,Paid Search,Starter,Healthcare,50-499,47.24
+AC00799,2024-08-18,Enterprise,United States,Paid Search,Starter,Retail,500+,69.78
+AC00800,2024-11-19,Mid-Market,Germany,Organic Search,Starter,Technology,50-499,51.57
+AC00801,2024-01-09,Mid-Market,United Kingdom,Referral,Starter,Financial Services,50-499,60.31
+AC00802,2024-08-08,Enterprise,United Kingdom,Partner,Starter,Technology,500+,59.41
+AC00803,2025-01-11,SMB,United States,Outbound,Growth,Financial Services,1-49,161.18
+AC00804,2025-11-02,SMB,Canada,Paid Search,Starter,Education,1-49,45.33
+AC00805,2025-06-23,SMB,Australia,Organic Search,Starter,Education,1-49,59.73
+AC00806,2025-07-25,Enterprise,United Kingdom,Partner,Starter,Technology,500+,57.1
+AC00807,2025-02-02,SMB,United Kingdom,Content,Growth,Financial Services,1-49,137.1
+AC00808,2024-03-21,SMB,Germany,Paid Search,Growth,Healthcare,1-49,185.43
+AC00809,2024-10-12,Mid-Market,Canada,Organic Search,Starter,Retail,50-499,48.53
+AC00810,2025-12-29,SMB,United States,Paid Search,Starter,Education,1-49,47.39
+AC00811,2024-02-02,Mid-Market,India,Paid Search,Enterprise,Retail,50-499,1222.78
+AC00812,2025-10-04,SMB,Australia,Paid Search,Growth,Professional Services,1-49,131.15
+AC00813,2025-05-15,Enterprise,India,Paid Search,Growth,Professional Services,500+,217.71
+AC00814,2024-07-26,Mid-Market,India,Partner,Growth,Healthcare,50-499,151.56
+AC00815,2025-07-22,SMB,India,Paid Search,Business,Healthcare,1-49,613.62
+AC00816,2025-09-03,Mid-Market,Australia,Paid Search,Business,Professional Services,50-499,418.04
+AC00817,2024-02-01,SMB,Canada,Organic Search,Growth,Professional Services,1-49,160.5
+AC00818,2024-03-18,SMB,United States,Content,Growth,Financial Services,1-49,167.47
+AC00819,2025-05-01,SMB,United Kingdom,Paid Search,Starter,Healthcare,1-49,52.9
+AC00820,2025-12-31,Mid-Market,Australia,Paid Search,Growth,Financial Services,50-499,154.73
+AC00821,2024-01-18,SMB,United Kingdom,Organic Search,Growth,Professional Services,1-49,157.97
+AC00822,2025-05-01,SMB,Germany,Partner,Starter,Professional Services,1-49,54.4
+AC00823,2024-04-09,Mid-Market,United States,Outbound,Enterprise,Professional Services,50-499,1781.51
+AC00824,2025-04-20,SMB,United States,Organic Search,Business,Healthcare,1-49,474.73
+AC00825,2025-03-31,SMB,United Kingdom,Organic Search,Starter,Education,1-49,49.34
+AC00826,2024-03-07,SMB,United Kingdom,Organic Search,Enterprise,Healthcare,1-49,1628.15
+AC00827,2025-05-12,SMB,United States,Partner,Starter,Professional Services,1-49,46.13
+AC00828,2025-10-17,Mid-Market,United States,Content,Growth,Financial Services,50-499,131.19
+AC00829,2025-09-23,SMB,Germany,Paid Search,Business,Healthcare,1-49,616.15
+AC00830,2024-01-22,SMB,United Kingdom,Paid Search,Starter,Retail,1-49,43.49
+AC00831,2024-06-28,Enterprise,United States,Outbound,Growth,Technology,500+,201.52
+AC00832,2024-06-25,SMB,United States,Outbound,Growth,Healthcare,1-49,160.68
+AC00833,2024-11-27,Mid-Market,United Kingdom,Paid Search,Starter,Healthcare,50-499,40.91
+AC00834,2024-04-14,SMB,United States,Organic Search,Growth,Financial Services,1-49,121.48
+AC00835,2025-09-16,Mid-Market,Australia,Paid Search,Starter,Professional Services,50-499,40.61
+AC00836,2025-07-21,Mid-Market,Germany,Outbound,Growth,Technology,50-499,127.46
+AC00837,2025-08-13,Mid-Market,United States,Partner,Starter,Financial Services,50-499,48.66
+AC00838,2024-05-24,SMB,United Kingdom,Partner,Starter,Healthcare,1-49,57.49
+AC00839,2024-01-11,SMB,United States,Outbound,Business,Technology,1-49,475.99
+AC00840,2025-10-27,Mid-Market,United States,Paid Search,Starter,Technology,50-499,48.63
+AC00841,2024-07-30,SMB,India,Paid Search,Growth,Retail,1-49,159.45
+AC00842,2025-04-24,SMB,United Kingdom,Organic Search,Business,Healthcare,1-49,467.05
+AC00843,2025-10-26,SMB,India,Outbound,Business,Professional Services,1-49,496.33
+AC00844,2024-01-27,Enterprise,United States,Referral,Starter,Retail,500+,91.33
+AC00845,2024-01-05,Mid-Market,United States,Paid Search,Business,Education,50-499,475.97
+AC00846,2024-01-04,SMB,United Kingdom,Organic Search,Business,Financial Services,1-49,486.41
+AC00847,2024-04-24,Mid-Market,United Kingdom,Outbound,Starter,Retail,50-499,39.45
+AC00848,2024-02-07,SMB,India,Outbound,Business,Retail,1-49,598.21
+AC00849,2025-08-22,SMB,United States,Partner,Business,Retail,1-49,618.66
+AC00850,2025-03-18,SMB,Germany,Organic Search,Growth,Technology,1-49,177.03
+AC00851,2025-12-17,SMB,Germany,Content,Growth,Technology,1-49,119.59
+AC00852,2025-08-08,SMB,United Kingdom,Outbound,Business,Financial Services,1-49,567.81
+AC00853,2025-12-05,Mid-Market,United States,Partner,Enterprise,Technology,50-499,1585.78
+AC00854,2024-06-23,Mid-Market,United Kingdom,Partner,Growth,Education,50-499,125.51
+AC00855,2024-07-29,SMB,United States,Content,Business,Professional Services,1-49,608.67
+AC00856,2025-09-12,SMB,Germany,Content,Business,Education,1-49,573.5
+AC00857,2024-06-28,SMB,United Kingdom,Referral,Business,Financial Services,1-49,431.83
+AC00858,2024-02-11,Enterprise,India,Paid Search,Enterprise,Education,500+,2282.54
+AC00859,2025-05-04,Mid-Market,Canada,Paid Search,Starter,Education,50-499,41.98
+AC00860,2025-08-08,Mid-Market,United Kingdom,Outbound,Starter,Professional Services,50-499,49.23
+AC00861,2025-12-08,SMB,Australia,Partner,Growth,Healthcare,1-49,129.86
+AC00862,2025-11-09,SMB,United Kingdom,Organic Search,Growth,Healthcare,1-49,129.27
+AC00863,2024-03-28,SMB,India,Organic Search,Growth,Retail,1-49,184.09
+AC00864,2025-07-18,SMB,United States,Content,Business,Technology,1-49,527.67
+AC00865,2025-09-10,SMB,India,Content,Enterprise,Financial Services,1-49,1374.03
+AC00866,2025-05-25,SMB,Germany,Content,Growth,Professional Services,1-49,171.26
+AC00867,2025-08-22,Enterprise,Germany,Paid Search,Business,Financial Services,500+,842.76
+AC00868,2025-09-04,SMB,United Kingdom,Outbound,Starter,Financial Services,1-49,59.43
+AC00869,2024-11-22,SMB,Germany,Outbound,Growth,Technology,1-49,181.76
+AC00870,2024-01-30,Mid-Market,United States,Paid Search,Starter,Education,50-499,59.17
+AC00871,2024-11-29,SMB,Australia,Organic Search,Growth,Healthcare,1-49,162.04
+AC00872,2024-05-27,Mid-Market,United States,Content,Growth,Professional Services,50-499,142.16
+AC00873,2024-03-24,SMB,United States,Organic Search,Business,Education,1-49,607.04
+AC00874,2024-04-01,Mid-Market,United Kingdom,Referral,Growth,Technology,50-499,127.41
+AC00875,2025-05-24,SMB,United States,Partner,Growth,Professional Services,1-49,130.52
+AC00876,2025-01-03,SMB,United States,Partner,Starter,Financial Services,1-49,48.77
+AC00877,2025-01-29,Mid-Market,Germany,Paid Search,Starter,Education,50-499,45.45
+AC00878,2025-06-28,SMB,United States,Outbound,Enterprise,Technology,1-49,1614.54
+AC00879,2025-02-04,SMB,Australia,Organic Search,Enterprise,Technology,1-49,1809.87
+AC00880,2025-04-05,SMB,United States,Outbound,Starter,Professional Services,1-49,50.03
+AC00881,2024-03-03,SMB,Australia,Organic Search,Starter,Technology,1-49,51.41
+AC00882,2025-09-14,Mid-Market,Germany,Partner,Growth,Professional Services,50-499,147.57
+AC00883,2024-11-24,SMB,United Kingdom,Outbound,Growth,Healthcare,1-49,166.64
+AC00884,2024-04-23,SMB,Australia,Organic Search,Growth,Technology,1-49,125.95
+AC00885,2025-08-17,SMB,India,Organic Search,Starter,Professional Services,1-49,40.27
+AC00886,2025-06-21,Mid-Market,Germany,Outbound,Growth,Professional Services,50-499,162.2
+AC00887,2024-02-08,SMB,United States,Organic Search,Starter,Financial Services,1-49,50.99
+AC00888,2024-05-21,Mid-Market,United Kingdom,Organic Search,Starter,Financial Services,50-499,48.18
+AC00889,2024-01-12,Mid-Market,Australia,Referral,Starter,Financial Services,50-499,46.56
+AC00890,2024-07-16,SMB,United States,Content,Growth,Retail,1-49,122.67
+AC00891,2024-03-14,Mid-Market,Germany,Referral,Growth,Healthcare,50-499,164.83
+AC00892,2025-06-02,SMB,United States,Paid Search,Starter,Healthcare,1-49,48.49
+AC00893,2025-01-16,SMB,Germany,Content,Growth,Financial Services,1-49,149.06
+AC00894,2025-12-17,Mid-Market,United States,Referral,Growth,Education,50-499,179.11
+AC00895,2025-07-01,Mid-Market,United States,Paid Search,Business,Financial Services,50-499,564.82
+AC00896,2025-03-23,SMB,India,Paid Search,Enterprise,Healthcare,1-49,1347.23
+AC00897,2025-01-07,SMB,Germany,Paid Search,Starter,Financial Services,1-49,53.69
+AC00898,2024-02-09,SMB,India,Paid Search,Business,Education,1-49,428.9
+AC00899,2024-02-21,SMB,India,Partner,Business,Education,1-49,442.78
+AC00900,2025-03-26,SMB,United Kingdom,Organic Search,Growth,Healthcare,1-49,167.08
+AC00901,2024-01-04,SMB,United States,Partner,Growth,Retail,1-49,127.64
+AC00902,2024-01-31,SMB,United States,Organic Search,Starter,Healthcare,1-49,45.38
+AC00903,2024-06-09,SMB,United Kingdom,Paid Search,Starter,Retail,1-49,59.0
+AC00904,2025-10-08,Mid-Market,United States,Organic Search,Enterprise,Healthcare,50-499,1697.23
+AC00905,2024-12-01,Mid-Market,India,Referral,Growth,Professional Services,50-499,181.52
+AC00906,2025-06-02,Mid-Market,United States,Outbound,Growth,Education,50-499,178.33
+AC00907,2024-10-27,SMB,United States,Paid Search,Growth,Healthcare,1-49,140.16
+AC00908,2024-05-06,SMB,United States,Organic Search,Starter,Education,1-49,53.14
+AC00909,2024-09-28,SMB,United States,Organic Search,Starter,Professional Services,1-49,47.55
+AC00910,2024-03-08,SMB,United States,Outbound,Growth,Education,1-49,165.94
+AC00911,2025-07-17,SMB,Canada,Paid Search,Growth,Education,1-49,142.56
+AC00912,2024-05-14,SMB,United States,Outbound,Business,Technology,1-49,399.5
+AC00913,2024-10-02,Mid-Market,Canada,Paid Search,Growth,Retail,50-499,125.5
+AC00914,2025-12-17,SMB,India,Organic Search,Growth,Education,1-49,170.9
+AC00915,2025-03-08,Mid-Market,Canada,Outbound,Business,Financial Services,50-499,418.06
+AC00916,2024-12-01,SMB,Canada,Referral,Starter,Education,1-49,52.42
+AC00917,2025-01-31,Mid-Market,United States,Organic Search,Growth,Retail,50-499,176.71
+AC00918,2025-07-27,SMB,United States,Content,Business,Professional Services,1-49,565.61
+AC00919,2024-07-05,SMB,United States,Organic Search,Starter,Financial Services,1-49,48.32
+AC00920,2025-04-10,SMB,India,Paid Search,Starter,Financial Services,1-49,43.8
+AC00921,2025-09-29,Mid-Market,Canada,Paid Search,Starter,Financial Services,50-499,59.54
+AC00922,2025-02-22,SMB,United States,Referral,Starter,Professional Services,1-49,51.69
+AC00923,2024-11-22,SMB,United Kingdom,Outbound,Growth,Retail,1-49,146.38
+AC00924,2024-04-16,SMB,Germany,Organic Search,Starter,Professional Services,1-49,59.97
+AC00925,2024-06-30,Mid-Market,Canada,Content,Growth,Financial Services,50-499,133.62
+AC00926,2025-11-22,SMB,United Kingdom,Partner,Starter,Financial Services,1-49,48.95
+AC00927,2025-01-30,SMB,India,Content,Starter,Professional Services,1-49,41.6
+AC00928,2024-08-08,SMB,Canada,Outbound,Starter,Professional Services,1-49,41.95
+AC00929,2024-11-01,Mid-Market,Canada,Content,Starter,Healthcare,50-499,47.99
+AC00930,2025-02-26,SMB,United States,Partner,Enterprise,Retail,1-49,1671.16
+AC00931,2025-01-27,SMB,United States,Paid Search,Starter,Retail,1-49,46.67
+AC00932,2025-05-26,Enterprise,India,Referral,Starter,Retail,500+,103.89
+AC00933,2024-07-07,SMB,United Kingdom,Partner,Starter,Education,1-49,56.95
+AC00934,2025-04-19,SMB,United Kingdom,Paid Search,Growth,Financial Services,1-49,178.04
+AC00935,2024-11-19,SMB,United Kingdom,Outbound,Growth,Financial Services,1-49,122.2
+AC00936,2025-11-18,SMB,United States,Organic Search,Business,Retail,1-49,572.94
+AC00937,2024-04-25,SMB,Germany,Outbound,Growth,Education,1-49,129.07
+AC00938,2024-04-18,SMB,United States,Organic Search,Growth,Education,1-49,166.02
+AC00939,2024-12-03,Mid-Market,Germany,Content,Growth,Professional Services,50-499,144.12
+AC00940,2025-01-06,Mid-Market,United Kingdom,Organic Search,Business,Education,50-499,558.13
+AC00941,2025-05-20,SMB,United States,Organic Search,Growth,Retail,1-49,133.54
+AC00942,2024-10-22,SMB,United States,Outbound,Starter,Healthcare,1-49,53.42
+AC00943,2025-10-29,SMB,Germany,Outbound,Business,Education,1-49,427.38
+AC00944,2024-12-12,Enterprise,United States,Outbound,Business,Financial Services,500+,745.56
+AC00945,2024-04-04,SMB,United States,Content,Growth,Financial Services,1-49,160.4
+AC00946,2024-03-28,SMB,Australia,Paid Search,Enterprise,Education,1-49,1426.37
+AC00947,2025-12-12,SMB,United States,Outbound,Business,Healthcare,1-49,557.23
+AC00948,2024-04-08,SMB,United States,Paid Search,Starter,Retail,1-49,54.31
+AC00949,2025-11-23,SMB,United States,Referral,Business,Retail,1-49,538.79
+AC00950,2024-07-22,Mid-Market,Germany,Referral,Growth,Financial Services,50-499,168.18
+AC00951,2024-03-09,SMB,United States,Organic Search,Growth,Professional Services,1-49,172.43
+AC00952,2024-08-10,Mid-Market,United States,Referral,Growth,Healthcare,50-499,180.31
+AC00953,2025-03-25,SMB,United States,Outbound,Business,Education,1-49,417.28
+AC00954,2024-11-08,Mid-Market,United States,Organic Search,Growth,Technology,50-499,157.52
+AC00955,2025-07-28,Mid-Market,United States,Content,Growth,Healthcare,50-499,169.41
+AC00956,2025-03-22,Enterprise,United States,Referral,Starter,Professional Services,500+,86.29
+AC00957,2024-10-19,SMB,United States,Organic Search,Growth,Professional Services,1-49,136.88
+AC00958,2025-04-08,SMB,United Kingdom,Partner,Business,Healthcare,1-49,459.15
+AC00959,2025-12-11,SMB,Germany,Organic Search,Business,Technology,1-49,527.72
+AC00960,2024-10-28,SMB,United States,Organic Search,Starter,Technology,1-49,47.27
+AC00961,2024-04-22,SMB,United States,Partner,Business,Retail,1-49,548.77
+AC00962,2024-10-25,Enterprise,India,Organic Search,Business,Healthcare,500+,776.14
+AC00963,2025-09-06,Enterprise,India,Organic Search,Growth,Technology,500+,280.27
+AC00964,2024-06-08,SMB,Canada,Outbound,Starter,Retail,1-49,44.76
+AC00965,2025-11-24,SMB,United States,Organic Search,Growth,Professional Services,1-49,170.65
+AC00966,2025-03-06,Mid-Market,United Kingdom,Outbound,Starter,Healthcare,50-499,53.84
+AC00967,2025-03-15,Enterprise,United States,Outbound,Starter,Professional Services,500+,58.55
+AC00968,2024-08-19,SMB,United States,Organic Search,Growth,Technology,1-49,132.62
+AC00969,2025-11-03,SMB,United States,Referral,Business,Healthcare,1-49,466.78
+AC00970,2024-01-27,Mid-Market,United Kingdom,Organic Search,Growth,Financial Services,50-499,181.96
+AC00971,2024-08-06,SMB,United States,Partner,Business,Healthcare,1-49,472.48
+AC00972,2024-11-01,SMB,Canada,Organic Search,Business,Retail,1-49,403.66
+AC00973,2024-12-14,Enterprise,United States,Content,Starter,Retail,500+,63.58
+AC00974,2024-12-12,Enterprise,United States,Organic Search,Starter,Technology,500+,95.54
+AC00975,2024-04-18,Mid-Market,Germany,Partner,Business,Professional Services,50-499,489.66
+AC00976,2024-06-13,Mid-Market,Germany,Organic Search,Business,Retail,50-499,578.2
+AC00977,2024-03-10,SMB,United States,Organic Search,Growth,Healthcare,1-49,149.4
+AC00978,2025-02-22,SMB,United Kingdom,Referral,Growth,Retail,1-49,175.45
+AC00979,2024-09-13,SMB,United States,Referral,Growth,Financial Services,1-49,122.39
+AC00980,2025-02-17,SMB,United States,Content,Business,Healthcare,1-49,504.68
+AC00981,2025-03-07,SMB,Australia,Organic Search,Business,Technology,1-49,575.94
+AC00982,2025-05-28,SMB,United States,Organic Search,Starter,Healthcare,1-49,54.08
+AC00983,2025-02-03,SMB,United Kingdom,Paid Search,Starter,Healthcare,1-49,58.0
+AC00984,2025-04-18,Mid-Market,United Kingdom,Paid Search,Starter,Technology,50-499,45.24
+AC00985,2025-03-05,SMB,United States,Content,Enterprise,Retail,1-49,1537.05
+AC00986,2025-04-21,SMB,United States,Content,Business,Financial Services,1-49,551.19
+AC00987,2025-03-26,SMB,United States,Content,Business,Retail,1-49,437.03
+AC00988,2024-08-19,SMB,India,Organic Search,Starter,Retail,1-49,57.19
+AC00989,2024-06-29,Mid-Market,Canada,Paid Search,Growth,Professional Services,50-499,140.08
+AC00990,2025-07-29,SMB,United States,Outbound,Starter,Technology,1-49,41.26
+AC00991,2024-09-07,SMB,United States,Paid Search,Growth,Professional Services,1-49,170.54
+AC00992,2025-02-05,Mid-Market,Canada,Partner,Starter,Education,50-499,54.75
+AC00993,2024-05-23,SMB,United States,Organic Search,Business,Financial Services,1-49,597.63
+AC00994,2024-11-11,SMB,United Kingdom,Paid Search,Starter,Healthcare,1-49,58.87
+AC00995,2025-01-22,SMB,Australia,Outbound,Growth,Education,1-49,137.88
+AC00996,2025-04-02,SMB,United Kingdom,Paid Search,Enterprise,Healthcare,1-49,1631.83
+AC00997,2025-01-19,SMB,United States,Content,Growth,Healthcare,1-49,186.19
+AC00998,2024-09-20,SMB,United States,Paid Search,Starter,Retail,1-49,44.58
+AC00999,2025-12-04,SMB,United States,Organic Search,Business,Technology,1-49,505.38
+AC01000,2025-01-09,SMB,United Kingdom,Paid Search,Growth,Retail,1-49,180.23
+AC01001,2025-08-13,SMB,India,Organic Search,Growth,Financial Services,1-49,126.11
+AC01002,2025-06-22,SMB,United States,Referral,Growth,Healthcare,1-49,181.44
+AC01003,2025-02-12,Mid-Market,United Kingdom,Organic Search,Business,Education,50-499,508.82
+AC01004,2025-10-09,SMB,Canada,Partner,Growth,Technology,1-49,179.08
+AC01005,2024-04-03,SMB,United States,Outbound,Growth,Professional Services,1-49,160.86
+AC01006,2025-11-04,SMB,United States,Paid Search,Growth,Professional Services,1-49,164.22
+AC01007,2025-09-13,SMB,United States,Organic Search,Starter,Retail,1-49,56.24
+AC01008,2025-01-03,SMB,Canada,Paid Search,Business,Financial Services,1-49,414.28
+AC01009,2025-06-20,Mid-Market,United Kingdom,Outbound,Starter,Retail,50-499,53.04
+AC01010,2025-01-15,Mid-Market,Australia,Referral,Growth,Healthcare,50-499,181.15
+AC01011,2024-07-15,SMB,Germany,Organic Search,Growth,Healthcare,1-49,183.31
+AC01012,2025-08-07,SMB,Australia,Referral,Starter,Retail,1-49,60.55
+AC01013,2024-06-28,Mid-Market,India,Referral,Growth,Financial Services,50-499,162.5
+AC01014,2024-08-17,SMB,Australia,Paid Search,Growth,Professional Services,1-49,161.66
+AC01015,2025-01-14,SMB,Germany,Organic Search,Starter,Technology,1-49,51.38
+AC01016,2025-09-04,SMB,Germany,Content,Starter,Education,1-49,52.6
+AC01017,2024-10-07,SMB,Australia,Organic Search,Business,Healthcare,1-49,536.65
+AC01018,2024-12-27,Mid-Market,Germany,Organic Search,Enterprise,Professional Services,50-499,1227.81
+AC01019,2024-01-31,SMB,India,Organic Search,Growth,Financial Services,1-49,125.16
+AC01020,2024-03-25,Enterprise,United Kingdom,Referral,Starter,Technology,500+,69.87
+AC01021,2024-02-10,SMB,Canada,Referral,Starter,Professional Services,1-49,46.13
+AC01022,2024-02-22,SMB,United Kingdom,Paid Search,Starter,Technology,1-49,45.85
+AC01023,2025-09-26,SMB,Germany,Paid Search,Growth,Professional Services,1-49,132.17
+AC01024,2025-09-07,SMB,United Kingdom,Partner,Enterprise,Education,1-49,1739.56
+AC01025,2025-08-23,SMB,Germany,Paid Search,Business,Education,1-49,615.74
+AC01026,2024-02-10,SMB,Germany,Content,Starter,Healthcare,1-49,53.04
+AC01027,2024-02-26,SMB,India,Paid Search,Enterprise,Financial Services,1-49,1836.93
+AC01028,2024-07-24,Mid-Market,United States,Organic Search,Growth,Technology,50-499,178.46
+AC01029,2025-02-17,SMB,Australia,Content,Starter,Healthcare,1-49,44.01
+AC01030,2024-09-01,SMB,Australia,Outbound,Growth,Technology,1-49,129.49
+AC01031,2024-12-22,SMB,India,Paid Search,Starter,Financial Services,1-49,43.87
+AC01032,2024-05-06,SMB,India,Outbound,Business,Healthcare,1-49,420.8
+AC01033,2025-06-18,Mid-Market,United Kingdom,Referral,Growth,Education,50-499,158.28
+AC01034,2024-08-17,Mid-Market,United Kingdom,Paid Search,Growth,Healthcare,50-499,138.15
+AC01035,2024-02-18,Mid-Market,United States,Outbound,Growth,Retail,50-499,180.41
+AC01036,2025-06-26,SMB,India,Outbound,Business,Education,1-49,536.94
+AC01037,2025-10-21,SMB,United States,Paid Search,Growth,Financial Services,1-49,143.31
+AC01038,2024-01-11,SMB,Australia,Partner,Growth,Professional Services,1-49,185.22
+AC01039,2024-11-15,SMB,Germany,Paid Search,Starter,Financial Services,1-49,60.22
+AC01040,2025-08-27,SMB,United Kingdom,Organic Search,Business,Education,1-49,574.04
+AC01041,2025-05-31,SMB,United States,Content,Growth,Technology,1-49,172.28
+AC01042,2025-09-18,SMB,United States,Referral,Starter,Financial Services,1-49,60.75
+AC01043,2024-10-30,SMB,Germany,Referral,Business,Professional Services,1-49,534.03
+AC01044,2024-09-29,SMB,United Kingdom,Referral,Starter,Healthcare,1-49,58.6
+AC01045,2025-06-02,Mid-Market,United States,Referral,Starter,Technology,50-499,40.63
+AC01046,2024-04-22,Mid-Market,Australia,Paid Search,Growth,Professional Services,50-499,156.35
+AC01047,2024-06-24,SMB,United States,Content,Starter,Healthcare,1-49,50.28
+AC01048,2025-03-15,Mid-Market,Germany,Partner,Growth,Education,50-499,121.73
+AC01049,2025-05-03,SMB,United States,Partner,Starter,Education,1-49,41.12
+AC01050,2024-03-28,Mid-Market,United States,Referral,Starter,Retail,50-499,39.68
+AC01051,2025-01-06,Enterprise,United States,Paid Search,Starter,Education,500+,116.43
+AC01052,2024-09-23,SMB,United Kingdom,Organic Search,Starter,Technology,1-49,40.38
+AC01053,2025-01-01,Mid-Market,United Kingdom,Paid Search,Enterprise,Financial Services,50-499,1484.64
+AC01054,2025-12-01,Enterprise,Australia,Organic Search,Growth,Professional Services,500+,194.8
+AC01055,2024-02-26,Mid-Market,United Kingdom,Partner,Growth,Healthcare,50-499,160.36
+AC01056,2025-12-28,Enterprise,United States,Outbound,Growth,Financial Services,500+,330.35
+AC01057,2024-11-24,SMB,United States,Paid Search,Business,Professional Services,1-49,406.27
+AC01058,2025-07-18,SMB,United States,Paid Search,Starter,Retail,1-49,57.71
+AC01059,2024-11-06,Mid-Market,India,Partner,Starter,Education,50-499,42.42
+AC01060,2024-08-15,SMB,United States,Organic Search,Growth,Financial Services,1-49,139.49
+AC01061,2025-07-17,SMB,India,Content,Growth,Professional Services,1-49,153.85
+AC01062,2025-05-17,SMB,United States,Paid Search,Business,Healthcare,1-49,608.03
+AC01063,2024-04-15,SMB,United States,Organic Search,Business,Professional Services,1-49,623.33
+AC01064,2025-05-30,SMB,United States,Organic Search,Business,Healthcare,1-49,574.95
+AC01065,2025-07-04,Mid-Market,United States,Content,Starter,Retail,50-499,55.28
+AC01066,2024-10-10,SMB,Germany,Paid Search,Starter,Technology,1-49,50.84
+AC01067,2025-11-07,Mid-Market,United Kingdom,Partner,Starter,Financial Services,50-499,53.88
+AC01068,2025-04-13,Mid-Market,United States,Organic Search,Business,Healthcare,50-499,431.63
+AC01069,2024-08-31,SMB,Canada,Organic Search,Business,Retail,1-49,459.65
+AC01070,2024-01-08,SMB,Canada,Outbound,Enterprise,Technology,1-49,1863.39
+AC01071,2025-05-08,SMB,India,Organic Search,Starter,Technology,1-49,60.8
+AC01072,2024-06-01,Enterprise,India,Organic Search,Business,Retail,500+,737.25
+AC01073,2025-07-07,Mid-Market,Canada,Referral,Growth,Healthcare,50-499,135.36
+AC01074,2025-01-18,SMB,Germany,Outbound,Business,Professional Services,1-49,450.74
+AC01075,2024-12-07,SMB,Germany,Paid Search,Growth,Education,1-49,151.71
+AC01076,2024-04-29,SMB,United Kingdom,Organic Search,Starter,Retail,1-49,44.13
+AC01077,2025-06-04,SMB,Australia,Content,Starter,Technology,1-49,53.5
+AC01078,2024-05-01,Enterprise,United States,Partner,Enterprise,Healthcare,500+,1681.59
+AC01079,2024-11-01,Mid-Market,Australia,Outbound,Growth,Professional Services,50-499,126.15
+AC01080,2025-09-03,SMB,India,Outbound,Growth,Technology,1-49,137.77
+AC01081,2025-11-03,Mid-Market,United States,Partner,Growth,Technology,50-499,171.33
+AC01082,2025-12-24,SMB,Germany,Paid Search,Growth,Professional Services,1-49,140.88
+AC01083,2025-12-01,Mid-Market,India,Paid Search,Enterprise,Healthcare,50-499,1516.79
+AC01084,2025-02-10,SMB,United States,Outbound,Starter,Financial Services,1-49,53.68
+AC01085,2024-05-26,SMB,United Kingdom,Outbound,Starter,Professional Services,1-49,56.59
+AC01086,2025-09-05,Mid-Market,India,Content,Business,Technology,50-499,468.16
+AC01087,2025-08-08,SMB,India,Referral,Growth,Professional Services,1-49,168.21
+AC01088,2025-12-24,Mid-Market,United States,Paid Search,Starter,Professional Services,50-499,45.51
+AC01089,2025-04-20,Enterprise,United States,Referral,Starter,Professional Services,500+,107.29
+AC01090,2024-04-13,SMB,Canada,Partner,Starter,Professional Services,1-49,49.14
+AC01091,2025-01-02,SMB,United States,Paid Search,Starter,Financial Services,1-49,59.63
+AC01092,2024-11-23,Mid-Market,United States,Outbound,Starter,Retail,50-499,60.86
+AC01093,2025-09-08,SMB,United States,Referral,Starter,Healthcare,1-49,56.27
+AC01094,2024-10-13,SMB,United States,Organic Search,Business,Education,1-49,604.77
+AC01095,2024-08-28,SMB,United Kingdom,Referral,Business,Technology,1-49,429.85
+AC01096,2024-02-28,Mid-Market,Canada,Partner,Business,Professional Services,50-499,546.16
+AC01097,2025-09-02,SMB,Canada,Content,Growth,Retail,1-49,132.5
+AC01098,2025-07-06,SMB,Australia,Paid Search,Starter,Retail,1-49,45.31
+AC01099,2024-01-31,Mid-Market,United Kingdom,Referral,Enterprise,Technology,50-499,1551.87
+AC01100,2024-11-13,SMB,United States,Referral,Business,Healthcare,1-49,565.81
+AC01101,2024-12-16,Mid-Market,United States,Referral,Growth,Professional Services,50-499,167.58
+AC01102,2024-12-09,SMB,United States,Organic Search,Starter,Professional Services,1-49,58.37
+AC01103,2025-11-02,Enterprise,United States,Content,Starter,Healthcare,500+,60.97
+AC01104,2024-04-20,SMB,United States,Content,Growth,Financial Services,1-49,181.31
+AC01105,2024-08-11,SMB,United States,Referral,Growth,Financial Services,1-49,178.73
+AC01106,2024-05-12,Mid-Market,United States,Referral,Starter,Financial Services,50-499,57.92
+AC01107,2024-06-27,SMB,Canada,Organic Search,Enterprise,Retail,1-49,1354.02
+AC01108,2025-10-25,SMB,Canada,Referral,Growth,Technology,1-49,154.83
+AC01109,2025-11-18,SMB,India,Paid Search,Growth,Professional Services,1-49,168.56
+AC01110,2024-02-02,Mid-Market,Germany,Outbound,Starter,Retail,50-499,60.72
+AC01111,2025-04-07,SMB,United Kingdom,Organic Search,Business,Professional Services,1-49,401.82
+AC01112,2024-06-19,SMB,United States,Outbound,Business,Professional Services,1-49,472.65
+AC01113,2024-05-20,SMB,United Kingdom,Paid Search,Starter,Technology,1-49,46.75
+AC01114,2024-08-01,SMB,United States,Partner,Growth,Professional Services,1-49,138.55
+AC01115,2024-05-22,SMB,United Kingdom,Partner,Growth,Healthcare,1-49,174.01
+AC01116,2024-12-24,SMB,United States,Organic Search,Business,Retail,1-49,409.32
+AC01117,2025-12-28,SMB,United Kingdom,Referral,Starter,Technology,1-49,47.13
+AC01118,2025-03-04,SMB,United States,Outbound,Business,Healthcare,1-49,559.01
+AC01119,2025-06-12,SMB,Canada,Partner,Growth,Financial Services,1-49,146.47
+AC01120,2024-12-26,SMB,Germany,Organic Search,Starter,Retail,1-49,42.38
+AC01121,2024-01-11,SMB,Australia,Referral,Starter,Professional Services,1-49,52.67
+AC01122,2024-03-02,SMB,Canada,Paid Search,Starter,Professional Services,1-49,50.72
+AC01123,2024-07-15,SMB,United Kingdom,Partner,Starter,Retail,1-49,60.85
+AC01124,2024-06-27,SMB,United States,Partner,Growth,Professional Services,1-49,169.39
+AC01125,2025-09-06,SMB,Australia,Organic Search,Business,Financial Services,1-49,620.65
+AC01126,2025-09-08,SMB,United Kingdom,Partner,Starter,Financial Services,1-49,43.31
+AC01127,2025-09-16,Mid-Market,United States,Outbound,Enterprise,Retail,50-499,1712.93
+AC01128,2025-04-11,SMB,United States,Outbound,Starter,Financial Services,1-49,51.36
+AC01129,2025-02-10,SMB,India,Organic Search,Growth,Financial Services,1-49,166.97
+AC01130,2025-04-19,SMB,Canada,Paid Search,Enterprise,Technology,1-49,1514.59
+AC01131,2024-10-24,SMB,United Kingdom,Paid Search,Business,Retail,1-49,446.89
+AC01132,2025-05-04,SMB,Canada,Organic Search,Growth,Healthcare,1-49,122.27
+AC01133,2025-08-03,SMB,United Kingdom,Paid Search,Business,Retail,1-49,587.44
+AC01134,2025-07-11,SMB,United Kingdom,Organic Search,Starter,Retail,1-49,57.17
+AC01135,2025-03-24,SMB,United States,Organic Search,Starter,Retail,1-49,42.78
+AC01136,2024-02-12,Mid-Market,United Kingdom,Partner,Growth,Education,50-499,162.46
+AC01137,2025-06-13,Enterprise,Canada,Paid Search,Starter,Professional Services,500+,117.98
+AC01138,2024-09-24,SMB,United States,Outbound,Growth,Healthcare,1-49,156.59
+AC01139,2025-06-27,SMB,Germany,Organic Search,Starter,Professional Services,1-49,46.19
+AC01140,2025-01-29,Mid-Market,United States,Referral,Business,Financial Services,50-499,597.02
+AC01141,2025-10-06,SMB,Canada,Paid Search,Business,Technology,1-49,543.46
+AC01142,2024-09-04,Mid-Market,Canada,Outbound,Business,Technology,50-499,560.92
+AC01143,2025-11-11,SMB,Canada,Outbound,Business,Technology,1-49,545.63
+AC01144,2025-09-09,Mid-Market,Canada,Paid Search,Starter,Retail,50-499,55.1
+AC01145,2024-08-30,Enterprise,India,Partner,Starter,Healthcare,500+,66.21
+AC01146,2024-12-18,SMB,United Kingdom,Organic Search,Growth,Financial Services,1-49,181.06
+AC01147,2025-01-23,SMB,Australia,Referral,Growth,Retail,1-49,138.36
+AC01148,2025-07-15,SMB,Australia,Organic Search,Growth,Professional Services,1-49,175.29
+AC01149,2025-05-18,SMB,United States,Paid Search,Growth,Retail,1-49,179.1
+AC01150,2025-09-14,SMB,United States,Organic Search,Growth,Technology,1-49,162.86
+AC01151,2024-09-27,Enterprise,United Kingdom,Content,Starter,Retail,500+,102.65
+AC01152,2025-01-04,SMB,United States,Referral,Starter,Education,1-49,41.6
+AC01153,2024-11-10,SMB,United States,Referral,Growth,Technology,1-49,148.45
+AC01154,2025-10-26,Mid-Market,United States,Paid Search,Growth,Education,50-499,160.21
+AC01155,2024-08-10,SMB,Canada,Paid Search,Enterprise,Professional Services,1-49,1254.42
+AC01156,2025-03-05,SMB,United States,Organic Search,Growth,Education,1-49,126.67
+AC01157,2024-03-28,Enterprise,Germany,Content,Business,Education,500+,575.48
+AC01158,2025-09-13,SMB,United Kingdom,Outbound,Business,Education,1-49,473.8
+AC01159,2024-10-07,SMB,Australia,Organic Search,Starter,Education,1-49,46.91
+AC01160,2024-09-05,SMB,United States,Outbound,Growth,Education,1-49,136.07
+AC01161,2025-03-02,Enterprise,United Kingdom,Paid Search,Growth,Professional Services,500+,281.85
+AC01162,2024-12-30,SMB,United States,Organic Search,Growth,Technology,1-49,150.92
+AC01163,2025-09-11,SMB,Canada,Referral,Starter,Retail,1-49,56.63
+AC01164,2025-01-23,SMB,United States,Organic Search,Business,Healthcare,1-49,514.28
+AC01165,2025-01-12,SMB,India,Organic Search,Enterprise,Healthcare,1-49,1209.6
+AC01166,2024-03-17,Enterprise,United States,Partner,Starter,Education,500+,114.43
+AC01167,2024-01-17,SMB,United Kingdom,Paid Search,Starter,Professional Services,1-49,40.42
+AC01168,2024-10-18,Enterprise,United States,Content,Starter,Financial Services,500+,100.64
+AC01169,2025-12-30,SMB,Canada,Partner,Business,Retail,1-49,424.72
+AC01170,2025-11-01,SMB,United Kingdom,Outbound,Growth,Professional Services,1-49,133.75
+AC01171,2025-04-04,Mid-Market,United States,Partner,Starter,Education,50-499,49.34
+AC01172,2025-04-06,SMB,United States,Outbound,Business,Technology,1-49,443.03
+AC01173,2024-10-13,SMB,United States,Paid Search,Growth,Retail,1-49,155.35
+AC01174,2024-05-09,Mid-Market,United States,Referral,Growth,Education,50-499,150.09
+AC01175,2024-01-07,SMB,India,Referral,Growth,Education,1-49,183.07
+AC01176,2024-09-04,SMB,United Kingdom,Content,Growth,Professional Services,1-49,125.13
+AC01177,2024-08-19,Enterprise,United States,Organic Search,Growth,Technology,500+,330.75
+AC01178,2024-05-20,SMB,India,Referral,Starter,Technology,1-49,55.08
+AC01179,2024-07-08,SMB,United States,Outbound,Growth,Technology,1-49,127.76
+AC01180,2024-01-19,SMB,United Kingdom,Paid Search,Business,Education,1-49,542.12
+AC01181,2025-03-20,SMB,Australia,Outbound,Growth,Education,1-49,177.15
+AC01182,2025-11-08,SMB,India,Paid Search,Business,Healthcare,1-49,576.05
+AC01183,2025-05-19,Mid-Market,Australia,Organic Search,Growth,Healthcare,50-499,181.9
+AC01184,2024-11-23,SMB,United Kingdom,Referral,Business,Professional Services,1-49,561.01
+AC01185,2024-11-03,Mid-Market,India,Paid Search,Starter,Professional Services,50-499,47.89
+AC01186,2024-08-12,SMB,United States,Organic Search,Business,Technology,1-49,605.89
+AC01187,2024-04-14,SMB,India,Organic Search,Starter,Education,1-49,44.17
+AC01188,2025-03-13,SMB,Germany,Organic Search,Starter,Technology,1-49,52.07
+AC01189,2025-02-18,Mid-Market,India,Outbound,Starter,Technology,50-499,56.08
+AC01190,2024-01-06,SMB,United States,Content,Starter,Education,1-49,58.43
+AC01191,2024-10-30,SMB,United States,Referral,Enterprise,Healthcare,1-49,1817.45
+AC01192,2024-07-22,Mid-Market,Canada,Organic Search,Enterprise,Retail,50-499,1256.52
+AC01193,2024-05-04,SMB,United Kingdom,Referral,Business,Professional Services,1-49,562.24
+AC01194,2025-05-28,SMB,United Kingdom,Outbound,Starter,Technology,1-49,43.7
+AC01195,2025-01-19,Mid-Market,India,Outbound,Business,Retail,50-499,574.15
+AC01196,2025-04-08,SMB,Canada,Paid Search,Business,Retail,1-49,556.54
+AC01197,2025-06-05,SMB,United States,Organic Search,Starter,Healthcare,1-49,43.2
+AC01198,2025-12-18,SMB,United Kingdom,Content,Growth,Technology,1-49,175.04
+AC01199,2025-08-09,SMB,United States,Outbound,Growth,Professional Services,1-49,150.16
+AC01200,2025-03-29,SMB,United States,Organic Search,Starter,Technology,1-49,51.19
+AC01201,2025-10-04,Mid-Market,United States,Outbound,Growth,Retail,50-499,184.33
+AC01202,2024-12-15,SMB,Germany,Organic Search,Business,Professional Services,1-49,546.65
+AC01203,2025-12-20,Mid-Market,Australia,Organic Search,Starter,Professional Services,50-499,52.18
+AC01204,2025-07-10,Enterprise,United Kingdom,Outbound,Growth,Healthcare,500+,362.96
+AC01205,2025-04-20,SMB,United States,Referral,Growth,Retail,1-49,132.56
+AC01206,2025-10-22,Mid-Market,Canada,Paid Search,Business,Professional Services,50-499,405.17
+AC01207,2025-01-11,Mid-Market,Germany,Content,Enterprise,Education,50-499,1424.04
+AC01208,2025-06-10,Enterprise,India,Outbound,Business,Retail,500+,1039.25
+AC01209,2024-07-27,SMB,United Kingdom,Organic Search,Growth,Retail,1-49,154.76
+AC01210,2025-12-05,SMB,Germany,Partner,Growth,Retail,1-49,165.45
+AC01211,2025-03-31,SMB,United Kingdom,Outbound,Growth,Technology,1-49,131.23
+AC01212,2025-07-25,SMB,United Kingdom,Referral,Growth,Retail,1-49,159.54
+AC01213,2024-12-02,SMB,Germany,Content,Starter,Healthcare,1-49,59.42
+AC01214,2025-09-25,SMB,United States,Partner,Growth,Technology,1-49,131.6
+AC01215,2024-02-24,SMB,United States,Organic Search,Business,Healthcare,1-49,547.2
+AC01216,2024-03-24,Mid-Market,United States,Organic Search,Growth,Technology,50-499,122.26
+AC01217,2025-01-05,SMB,United Kingdom,Outbound,Business,Healthcare,1-49,518.47
+AC01218,2025-06-19,SMB,United Kingdom,Content,Growth,Technology,1-49,168.92
+AC01219,2025-08-14,SMB,Canada,Organic Search,Growth,Professional Services,1-49,121.48
+AC01220,2024-11-17,SMB,United Kingdom,Organic Search,Starter,Retail,1-49,46.56
+AC01221,2025-04-19,SMB,United States,Outbound,Starter,Healthcare,1-49,58.56
+AC01222,2025-02-08,SMB,Germany,Organic Search,Growth,Education,1-49,134.32
+AC01223,2025-12-03,SMB,United States,Organic Search,Growth,Retail,1-49,167.67
+AC01224,2025-04-23,SMB,India,Content,Starter,Technology,1-49,52.7
+AC01225,2024-10-31,SMB,United States,Outbound,Starter,Retail,1-49,42.81
+AC01226,2025-12-09,SMB,United Kingdom,Content,Starter,Education,1-49,55.55
+AC01227,2024-03-19,SMB,United Kingdom,Partner,Business,Technology,1-49,518.68
+AC01228,2025-12-20,SMB,Germany,Paid Search,Business,Education,1-49,424.36
+AC01229,2024-04-22,SMB,United States,Content,Growth,Retail,1-49,182.86
+AC01230,2024-07-29,SMB,India,Paid Search,Starter,Technology,1-49,50.05
+AC01231,2025-08-23,SMB,United Kingdom,Paid Search,Starter,Education,1-49,55.63
+AC01232,2025-06-20,Mid-Market,United Kingdom,Content,Starter,Technology,50-499,44.0
+AC01233,2025-12-10,Enterprise,United Kingdom,Partner,Growth,Retail,500+,262.7
+AC01234,2025-07-02,Mid-Market,United States,Content,Starter,Professional Services,50-499,55.55
+AC01235,2025-04-10,SMB,United Kingdom,Organic Search,Starter,Healthcare,1-49,54.06
+AC01236,2024-09-10,SMB,United States,Content,Enterprise,Technology,1-49,1384.1
+AC01237,2024-01-04,SMB,United States,Partner,Growth,Technology,1-49,169.24
+AC01238,2024-03-31,Mid-Market,Canada,Partner,Business,Healthcare,50-499,512.6
+AC01239,2024-08-05,Mid-Market,United Kingdom,Content,Starter,Financial Services,50-499,46.89
+AC01240,2024-01-30,Mid-Market,United States,Paid Search,Starter,Technology,50-499,56.55
+AC01241,2025-01-06,Mid-Market,United States,Outbound,Enterprise,Retail,50-499,1615.25
+AC01242,2025-07-22,SMB,United States,Partner,Growth,Education,1-49,153.21
+AC01243,2025-12-05,Mid-Market,United States,Outbound,Growth,Professional Services,50-499,171.04
+AC01244,2024-12-23,Mid-Market,Canada,Content,Enterprise,Retail,50-499,1566.71
+AC01245,2025-10-01,SMB,United States,Partner,Growth,Financial Services,1-49,182.13
+AC01246,2025-12-21,Mid-Market,India,Organic Search,Starter,Education,50-499,57.24
+AC01247,2025-09-20,SMB,United States,Organic Search,Growth,Professional Services,1-49,143.22
+AC01248,2024-12-05,Enterprise,United States,Content,Starter,Education,500+,89.29
+AC01249,2024-08-25,Mid-Market,Germany,Content,Starter,Education,50-499,60.31
+AC01250,2025-12-15,SMB,United States,Content,Starter,Healthcare,1-49,58.94
+AC01251,2024-06-25,SMB,United Kingdom,Organic Search,Business,Retail,1-49,442.13
+AC01252,2024-10-27,SMB,India,Paid Search,Growth,Financial Services,1-49,137.59
+AC01253,2024-02-24,Mid-Market,India,Outbound,Starter,Financial Services,50-499,47.24
+AC01254,2025-08-03,Mid-Market,Australia,Outbound,Starter,Financial Services,50-499,58.6
+AC01255,2025-04-20,SMB,United States,Organic Search,Growth,Education,1-49,181.38
+AC01256,2024-03-03,Mid-Market,United Kingdom,Partner,Business,Retail,50-499,579.37
+AC01257,2024-06-11,SMB,India,Organic Search,Starter,Technology,1-49,45.28
+AC01258,2025-02-10,SMB,India,Referral,Starter,Technology,1-49,58.76
+AC01259,2025-01-30,SMB,United States,Organic Search,Business,Financial Services,1-49,406.58
+AC01260,2025-08-09,SMB,United States,Organic Search,Business,Retail,1-49,494.14
+AC01261,2024-07-13,SMB,United States,Organic Search,Business,Technology,1-49,484.0
+AC01262,2025-11-06,SMB,United States,Content,Starter,Professional Services,1-49,51.0
+AC01263,2024-11-20,SMB,Canada,Outbound,Starter,Technology,1-49,51.56
+AC01264,2025-08-24,SMB,United States,Content,Growth,Healthcare,1-49,134.31
+AC01265,2024-06-23,Mid-Market,United States,Referral,Starter,Healthcare,50-499,43.71
+AC01266,2024-01-28,SMB,United States,Paid Search,Business,Retail,1-49,579.64
+AC01267,2024-02-10,Mid-Market,United Kingdom,Paid Search,Starter,Education,50-499,40.88
+AC01268,2024-09-29,SMB,United States,Partner,Growth,Retail,1-49,152.27
+AC01269,2025-11-27,SMB,United Kingdom,Paid Search,Business,Financial Services,1-49,442.23
+AC01270,2024-02-05,SMB,United States,Outbound,Enterprise,Education,1-49,1414.76
+AC01271,2024-09-26,SMB,India,Outbound,Growth,Technology,1-49,137.79
+AC01272,2024-03-20,SMB,United States,Outbound,Enterprise,Professional Services,1-49,1677.13
+AC01273,2025-11-11,SMB,United Kingdom,Paid Search,Starter,Education,1-49,49.26
+AC01274,2025-05-08,SMB,United States,Referral,Growth,Healthcare,1-49,139.28
+AC01275,2025-07-11,SMB,United States,Organic Search,Starter,Education,1-49,57.53
+AC01276,2025-06-05,SMB,United States,Organic Search,Enterprise,Retail,1-49,1257.07
+AC01277,2025-04-25,SMB,United States,Outbound,Business,Technology,1-49,571.29
+AC01278,2025-07-19,Mid-Market,United States,Referral,Starter,Education,50-499,44.68
+AC01279,2024-01-06,SMB,United Kingdom,Outbound,Starter,Education,1-49,59.44
+AC01280,2025-09-24,Enterprise,Canada,Organic Search,Growth,Healthcare,500+,331.93
+AC01281,2025-06-24,Mid-Market,United States,Content,Starter,Retail,50-499,51.47
+AC01282,2025-06-24,Enterprise,United Kingdom,Content,Business,Technology,500+,603.5
+AC01283,2024-10-14,Mid-Market,United Kingdom,Referral,Starter,Education,50-499,51.93
+AC01284,2025-08-08,SMB,United States,Outbound,Business,Healthcare,1-49,582.21
+AC01285,2024-10-06,SMB,United States,Paid Search,Growth,Education,1-49,126.72
+AC01286,2024-02-05,SMB,United States,Outbound,Growth,Professional Services,1-49,147.06
+AC01287,2025-10-25,Mid-Market,United States,Outbound,Starter,Education,50-499,58.25
+AC01288,2024-06-20,SMB,United Kingdom,Outbound,Enterprise,Education,1-49,1798.7
+AC01289,2024-03-15,SMB,India,Outbound,Growth,Financial Services,1-49,152.61
+AC01290,2025-03-30,Mid-Market,India,Referral,Growth,Healthcare,50-499,156.61
+AC01291,2024-06-19,SMB,India,Outbound,Growth,Education,1-49,170.42
+AC01292,2025-09-19,SMB,United Kingdom,Partner,Business,Retail,1-49,574.26
+AC01293,2024-11-20,Mid-Market,United States,Organic Search,Business,Education,50-499,598.62
+AC01294,2024-01-04,SMB,United States,Organic Search,Business,Education,1-49,588.69
+AC01295,2025-11-26,SMB,United States,Outbound,Growth,Education,1-49,146.99
+AC01296,2025-01-11,Mid-Market,United States,Partner,Business,Financial Services,50-499,545.1
+AC01297,2024-07-11,SMB,United States,Referral,Starter,Technology,1-49,49.86
+AC01298,2025-05-10,SMB,United Kingdom,Content,Business,Education,1-49,425.69
+AC01299,2025-01-22,SMB,United States,Partner,Growth,Education,1-49,174.29
+AC01300,2024-01-22,Mid-Market,United States,Paid Search,Growth,Healthcare,50-499,159.55
+AC01301,2025-07-09,SMB,Australia,Paid Search,Enterprise,Healthcare,1-49,1238.33
+AC01302,2024-10-20,Enterprise,United States,Partner,Enterprise,Education,500+,3126.38
+AC01303,2025-05-26,Mid-Market,Germany,Outbound,Growth,Retail,50-499,138.18
+AC01304,2025-10-16,SMB,United States,Referral,Growth,Retail,1-49,123.84
+AC01305,2025-03-22,SMB,United Kingdom,Referral,Business,Education,1-49,535.41
+AC01306,2025-05-05,SMB,United States,Outbound,Enterprise,Education,1-49,1693.11
+AC01307,2024-07-05,Mid-Market,United Kingdom,Outbound,Business,Professional Services,50-499,515.36
+AC01308,2024-06-22,SMB,United States,Outbound,Starter,Education,1-49,39.32
+AC01309,2024-10-30,SMB,United States,Organic Search,Starter,Professional Services,1-49,51.92
+AC01310,2025-09-15,SMB,Canada,Outbound,Business,Technology,1-49,400.68
+AC01311,2025-01-18,Enterprise,United States,Referral,Business,Financial Services,500+,865.36
+AC01312,2024-09-11,SMB,United States,Organic Search,Business,Professional Services,1-49,459.22
+AC01313,2025-07-23,Mid-Market,India,Partner,Growth,Professional Services,50-499,177.6
+AC01314,2025-09-15,SMB,United States,Outbound,Growth,Professional Services,1-49,120.01
+AC01315,2025-10-21,Mid-Market,United Kingdom,Referral,Growth,Retail,50-499,125.72
+AC01316,2024-08-06,SMB,United Kingdom,Outbound,Business,Technology,1-49,500.56
+AC01317,2025-06-02,SMB,United States,Paid Search,Starter,Technology,1-49,55.93
+AC01318,2025-03-07,Mid-Market,United Kingdom,Organic Search,Growth,Retail,50-499,182.4
+AC01319,2024-11-24,Enterprise,United States,Paid Search,Business,Professional Services,500+,820.38
+AC01320,2024-10-17,SMB,Australia,Paid Search,Business,Professional Services,1-49,479.02
+AC01321,2024-03-24,SMB,United States,Partner,Starter,Financial Services,1-49,40.18
+AC01322,2024-07-19,SMB,United States,Outbound,Business,Healthcare,1-49,530.27
+AC01323,2025-02-05,SMB,United States,Outbound,Starter,Technology,1-49,47.58
+AC01324,2025-10-10,SMB,India,Organic Search,Starter,Technology,1-49,59.25
+AC01325,2025-09-25,Mid-Market,Germany,Paid Search,Growth,Education,50-499,151.39
+AC01326,2024-05-17,SMB,India,Organic Search,Starter,Professional Services,1-49,56.08
+AC01327,2025-05-11,Mid-Market,Canada,Partner,Enterprise,Technology,50-499,1771.36
+AC01328,2024-03-02,SMB,Canada,Paid Search,Business,Healthcare,1-49,421.27
+AC01329,2025-05-08,SMB,United Kingdom,Referral,Starter,Financial Services,1-49,48.92
+AC01330,2024-09-06,SMB,India,Outbound,Business,Retail,1-49,599.88
+AC01331,2024-11-24,SMB,United Kingdom,Partner,Growth,Education,1-49,147.66
+AC01332,2025-06-08,SMB,United States,Paid Search,Business,Retail,1-49,526.11
+AC01333,2024-11-06,SMB,Canada,Paid Search,Business,Technology,1-49,595.26
+AC01334,2025-08-13,Enterprise,United Kingdom,Partner,Growth,Education,500+,190.68
+AC01335,2025-01-25,Mid-Market,United States,Referral,Starter,Financial Services,50-499,58.93
+AC01336,2025-12-31,Mid-Market,United States,Organic Search,Starter,Financial Services,50-499,47.95
+AC01337,2025-04-11,SMB,United States,Outbound,Growth,Technology,1-49,158.96
+AC01338,2024-08-04,SMB,Germany,Referral,Enterprise,Healthcare,1-49,1420.48
+AC01339,2025-07-20,SMB,United States,Referral,Growth,Healthcare,1-49,154.54
+AC01340,2024-10-25,SMB,Germany,Organic Search,Growth,Technology,1-49,122.5
+AC01341,2025-01-25,SMB,United Kingdom,Paid Search,Starter,Financial Services,1-49,40.64
+AC01342,2024-04-10,SMB,Australia,Paid Search,Business,Technology,1-49,492.33
+AC01343,2024-03-28,SMB,United States,Paid Search,Starter,Professional Services,1-49,46.59
+AC01344,2025-02-24,SMB,India,Referral,Business,Financial Services,1-49,537.48
+AC01345,2024-05-16,SMB,United Kingdom,Referral,Growth,Healthcare,1-49,121.74
+AC01346,2025-12-30,SMB,United States,Content,Starter,Education,1-49,42.9
+AC01347,2025-09-17,SMB,United States,Content,Starter,Retail,1-49,43.82
+AC01348,2025-05-27,SMB,United States,Organic Search,Growth,Education,1-49,148.73
+AC01349,2025-06-21,SMB,United States,Organic Search,Starter,Technology,1-49,44.64
+AC01350,2025-03-11,SMB,Australia,Outbound,Business,Education,1-49,430.11
+AC01351,2024-02-14,SMB,India,Content,Business,Technology,1-49,533.39
+AC01352,2024-10-13,Mid-Market,Canada,Outbound,Starter,Professional Services,50-499,55.6
+AC01353,2024-12-28,SMB,United Kingdom,Organic Search,Growth,Healthcare,1-49,165.15
+AC01354,2025-10-31,SMB,United Kingdom,Paid Search,Starter,Retail,1-49,45.29
+AC01355,2024-06-09,Enterprise,Germany,Organic Search,Starter,Technology,500+,73.21
+AC01356,2024-12-29,SMB,Germany,Outbound,Business,Education,1-49,536.58
+AC01357,2024-09-08,Mid-Market,United States,Referral,Business,Professional Services,50-499,537.22
+AC01358,2024-04-08,Mid-Market,India,Referral,Business,Financial Services,50-499,447.0
+AC01359,2024-03-16,SMB,United States,Referral,Starter,Technology,1-49,44.54
+AC01360,2024-09-24,SMB,Germany,Paid Search,Growth,Professional Services,1-49,151.03
+AC01361,2024-03-01,Mid-Market,India,Partner,Growth,Professional Services,50-499,135.15
+AC01362,2024-02-19,Enterprise,Australia,Organic Search,Enterprise,Healthcare,500+,3624.65
+AC01363,2024-09-13,SMB,United States,Partner,Growth,Retail,1-49,139.89
+AC01364,2024-05-27,SMB,United Kingdom,Outbound,Enterprise,Technology,1-49,1301.68
+AC01365,2025-02-09,SMB,United States,Partner,Starter,Healthcare,1-49,42.54
+AC01366,2024-01-13,SMB,Germany,Paid Search,Growth,Financial Services,1-49,127.73
+AC01367,2024-08-08,Mid-Market,United States,Outbound,Business,Technology,50-499,497.95
+AC01368,2024-11-27,SMB,Canada,Outbound,Growth,Professional Services,1-49,119.4
+AC01369,2025-12-05,Mid-Market,India,Organic Search,Growth,Retail,50-499,155.57
+AC01370,2025-04-08,Mid-Market,United States,Organic Search,Growth,Education,50-499,139.2
+AC01371,2025-10-05,SMB,United States,Partner,Enterprise,Technology,1-49,1571.87
+AC01372,2024-09-07,SMB,Canada,Paid Search,Starter,Professional Services,1-49,59.83
+AC01373,2024-11-24,Mid-Market,United Kingdom,Organic Search,Enterprise,Professional Services,50-499,1785.42
+AC01374,2024-11-03,Mid-Market,United States,Organic Search,Growth,Healthcare,50-499,157.85
+AC01375,2025-10-10,Mid-Market,United States,Organic Search,Growth,Technology,50-499,147.23
+AC01376,2025-12-02,SMB,United Kingdom,Referral,Growth,Healthcare,1-49,166.03
+AC01377,2025-12-04,SMB,Canada,Partner,Starter,Retail,1-49,59.56
+AC01378,2025-07-03,SMB,United Kingdom,Organic Search,Enterprise,Professional Services,1-49,1529.42
+AC01379,2025-01-02,Mid-Market,United States,Outbound,Business,Financial Services,50-499,421.5
+AC01380,2025-01-30,SMB,United Kingdom,Paid Search,Enterprise,Education,1-49,1715.96
+AC01381,2025-12-17,SMB,United States,Paid Search,Enterprise,Education,1-49,1206.27
+AC01382,2024-07-26,SMB,United States,Organic Search,Growth,Financial Services,1-49,170.47
+AC01383,2024-09-10,SMB,Australia,Outbound,Growth,Professional Services,1-49,124.89
+AC01384,2025-10-17,Mid-Market,United States,Content,Business,Financial Services,50-499,423.14
+AC01385,2024-10-09,SMB,United Kingdom,Referral,Starter,Professional Services,1-49,56.44
+AC01386,2024-06-20,SMB,India,Organic Search,Business,Professional Services,1-49,554.03
+AC01387,2025-02-13,Mid-Market,United Kingdom,Paid Search,Growth,Healthcare,50-499,156.88
+AC01388,2024-08-25,Mid-Market,Canada,Organic Search,Growth,Education,50-499,174.22
+AC01389,2025-10-13,SMB,United States,Outbound,Growth,Healthcare,1-49,176.28
+AC01390,2025-10-26,SMB,United States,Organic Search,Growth,Healthcare,1-49,149.88
+AC01391,2024-08-11,Enterprise,United States,Content,Starter,Retail,500+,77.98
+AC01392,2025-01-22,Mid-Market,Australia,Referral,Growth,Healthcare,50-499,143.18
+AC01393,2025-12-20,SMB,Germany,Referral,Growth,Retail,1-49,130.7
+AC01394,2025-06-26,SMB,United States,Outbound,Starter,Retail,1-49,57.85
+AC01395,2024-06-06,SMB,United States,Organic Search,Starter,Healthcare,1-49,48.36
+AC01396,2025-03-07,SMB,United States,Outbound,Growth,Healthcare,1-49,177.84
+AC01397,2025-03-29,Mid-Market,United Kingdom,Organic Search,Starter,Professional Services,50-499,40.55
+AC01398,2025-04-22,SMB,Canada,Outbound,Business,Technology,1-49,424.14
+AC01399,2024-01-19,SMB,Canada,Referral,Starter,Professional Services,1-49,40.09
+AC01400,2024-08-06,Mid-Market,India,Organic Search,Growth,Retail,50-499,159.56
+AC01401,2025-09-16,Enterprise,United States,Outbound,Starter,Technology,500+,56.31
+AC01402,2024-06-25,Mid-Market,Canada,Organic Search,Growth,Professional Services,50-499,146.2
+AC01403,2024-08-07,SMB,United Kingdom,Organic Search,Growth,Financial Services,1-49,125.28
+AC01404,2024-08-23,SMB,United States,Outbound,Growth,Professional Services,1-49,144.24
+AC01405,2024-05-09,SMB,India,Referral,Growth,Education,1-49,142.54
+AC01406,2024-04-23,SMB,United States,Content,Growth,Technology,1-49,162.34
+AC01407,2024-09-10,SMB,Australia,Partner,Starter,Financial Services,1-49,53.58
+AC01408,2025-10-01,SMB,Australia,Partner,Growth,Professional Services,1-49,126.11
+AC01409,2024-01-02,SMB,India,Paid Search,Growth,Retail,1-49,147.37
+AC01410,2024-07-26,Mid-Market,United Kingdom,Organic Search,Growth,Education,50-499,162.28
+AC01411,2024-02-14,Enterprise,United States,Content,Growth,Professional Services,500+,250.53
+AC01412,2025-02-14,SMB,Germany,Organic Search,Business,Healthcare,1-49,490.61
+AC01413,2024-07-02,SMB,Australia,Referral,Growth,Education,1-49,160.35
+AC01414,2025-08-01,SMB,United Kingdom,Paid Search,Starter,Technology,1-49,48.08
+AC01415,2025-03-03,SMB,Australia,Paid Search,Starter,Technology,1-49,39.88
+AC01416,2025-07-26,SMB,United States,Referral,Starter,Education,1-49,44.11
+AC01417,2025-04-09,SMB,United Kingdom,Outbound,Growth,Professional Services,1-49,171.24
+AC01418,2024-11-16,Mid-Market,Germany,Outbound,Business,Financial Services,50-499,455.0
+AC01419,2025-09-21,SMB,United States,Outbound,Business,Financial Services,1-49,582.82
+AC01420,2024-12-14,Mid-Market,United Kingdom,Paid Search,Growth,Financial Services,50-499,150.51
+AC01421,2025-11-25,SMB,India,Referral,Starter,Financial Services,1-49,49.63
+AC01422,2025-12-28,SMB,Germany,Organic Search,Business,Education,1-49,572.22
+AC01423,2025-03-06,SMB,India,Outbound,Starter,Retail,1-49,47.65
+AC01424,2025-05-08,SMB,United States,Paid Search,Growth,Financial Services,1-49,135.19
+AC01425,2024-07-05,SMB,India,Referral,Business,Retail,1-49,422.79
+AC01426,2025-08-18,Enterprise,United States,Organic Search,Growth,Healthcare,500+,205.31
+AC01427,2025-05-05,SMB,United Kingdom,Outbound,Starter,Technology,1-49,49.56
+AC01428,2025-10-21,SMB,United Kingdom,Outbound,Starter,Financial Services,1-49,57.05
+AC01429,2024-07-14,SMB,Germany,Outbound,Growth,Healthcare,1-49,149.89
+AC01430,2025-07-29,SMB,India,Organic Search,Starter,Financial Services,1-49,48.35
+AC01431,2024-12-09,SMB,Australia,Content,Growth,Retail,1-49,139.24
+AC01432,2024-05-15,SMB,Canada,Paid Search,Growth,Professional Services,1-49,132.57
+AC01433,2024-05-05,Mid-Market,United Kingdom,Paid Search,Starter,Healthcare,50-499,57.51
+AC01434,2025-02-14,SMB,United Kingdom,Paid Search,Starter,Financial Services,1-49,41.3
+AC01435,2024-08-21,SMB,United Kingdom,Paid Search,Business,Healthcare,1-49,601.77
+AC01436,2024-03-15,Mid-Market,United States,Referral,Growth,Education,50-499,121.0
+AC01437,2024-11-08,Mid-Market,United Kingdom,Organic Search,Business,Professional Services,50-499,516.47
+AC01438,2025-04-22,SMB,Germany,Paid Search,Growth,Education,1-49,123.11
+AC01439,2024-08-21,SMB,Australia,Partner,Starter,Education,1-49,56.39
+AC01440,2025-11-29,SMB,Germany,Outbound,Growth,Financial Services,1-49,133.38
+AC01441,2025-07-23,SMB,United States,Partner,Growth,Technology,1-49,157.15
+AC01442,2025-01-09,SMB,United Kingdom,Referral,Growth,Retail,1-49,180.65
+AC01443,2025-11-14,Mid-Market,United States,Organic Search,Business,Technology,50-499,544.99
+AC01444,2024-11-12,SMB,United States,Outbound,Business,Retail,1-49,439.24
+AC01445,2024-04-12,Mid-Market,United Kingdom,Organic Search,Business,Education,50-499,578.09
+AC01446,2024-01-27,SMB,United States,Paid Search,Growth,Healthcare,1-49,148.8
+AC01447,2025-11-16,Mid-Market,United States,Organic Search,Growth,Education,50-499,120.08
+AC01448,2025-12-02,Mid-Market,Canada,Partner,Growth,Education,50-499,151.84
+AC01449,2025-06-24,SMB,United Kingdom,Paid Search,Starter,Financial Services,1-49,57.12
+AC01450,2024-03-16,SMB,United Kingdom,Partner,Business,Financial Services,1-49,495.75
+AC01451,2024-08-02,SMB,United States,Paid Search,Business,Healthcare,1-49,569.51
+AC01452,2024-01-31,Mid-Market,United Kingdom,Referral,Starter,Financial Services,50-499,54.76
+AC01453,2024-02-07,SMB,United Kingdom,Referral,Business,Technology,1-49,501.8
+AC01454,2024-06-28,SMB,United Kingdom,Organic Search,Business,Education,1-49,471.79
+AC01455,2025-02-22,SMB,United Kingdom,Paid Search,Growth,Healthcare,1-49,167.91
+AC01456,2024-02-17,Mid-Market,United States,Partner,Business,Financial Services,50-499,482.04
+AC01457,2025-12-20,SMB,India,Referral,Starter,Healthcare,1-49,42.95
+AC01458,2024-11-28,SMB,United States,Organic Search,Starter,Professional Services,1-49,46.28
+AC01459,2024-07-11,Enterprise,United Kingdom,Partner,Starter,Education,500+,114.74
+AC01460,2025-01-12,SMB,United States,Paid Search,Growth,Financial Services,1-49,138.2
+AC01461,2025-07-31,Mid-Market,United Kingdom,Organic Search,Growth,Technology,50-499,134.95
+AC01462,2024-08-16,SMB,United States,Organic Search,Enterprise,Technology,1-49,1289.2
+AC01463,2024-02-04,SMB,Germany,Referral,Starter,Healthcare,1-49,40.42
+AC01464,2024-02-07,Mid-Market,United States,Paid Search,Starter,Healthcare,50-499,60.74
+AC01465,2025-09-14,Mid-Market,Canada,Partner,Growth,Healthcare,50-499,155.19
+AC01466,2024-03-22,Mid-Market,United States,Paid Search,Starter,Technology,50-499,55.29
+AC01467,2025-04-09,SMB,United States,Outbound,Business,Healthcare,1-49,572.77
+AC01468,2024-10-08,SMB,United Kingdom,Paid Search,Growth,Healthcare,1-49,142.82
+AC01469,2025-07-22,SMB,United Kingdom,Partner,Enterprise,Financial Services,1-49,1738.1
+AC01470,2024-02-14,SMB,United Kingdom,Outbound,Growth,Retail,1-49,183.67
+AC01471,2025-10-18,SMB,India,Paid Search,Starter,Retail,1-49,55.56
+AC01472,2025-05-25,SMB,Australia,Organic Search,Starter,Technology,1-49,54.89
+AC01473,2024-11-24,SMB,India,Referral,Starter,Healthcare,1-49,48.73
+AC01474,2024-05-31,SMB,United States,Content,Enterprise,Healthcare,1-49,1766.71
+AC01475,2025-12-15,SMB,Germany,Content,Growth,Professional Services,1-49,125.16
+AC01476,2024-08-08,SMB,United Kingdom,Organic Search,Growth,Education,1-49,169.47
+AC01477,2024-12-24,Mid-Market,Canada,Outbound,Starter,Financial Services,50-499,47.18
+AC01478,2024-10-15,SMB,India,Paid Search,Business,Professional Services,1-49,526.29
+AC01479,2024-06-17,SMB,Canada,Organic Search,Starter,Healthcare,1-49,58.89
+AC01480,2024-10-31,Mid-Market,India,Partner,Business,Education,50-499,535.06
+AC01481,2024-04-20,Mid-Market,Australia,Referral,Business,Technology,50-499,404.94
+AC01482,2024-01-02,SMB,United States,Referral,Starter,Professional Services,1-49,55.13
+AC01483,2024-07-30,SMB,Canada,Outbound,Growth,Retail,1-49,181.49
+AC01484,2024-03-22,SMB,United Kingdom,Paid Search,Starter,Technology,1-49,53.36
+AC01485,2024-10-30,SMB,India,Partner,Growth,Retail,1-49,176.96
+AC01486,2025-09-22,Mid-Market,Germany,Paid Search,Enterprise,Technology,50-499,1755.9
+AC01487,2024-04-28,Enterprise,United States,Organic Search,Growth,Financial Services,500+,202.48
+AC01488,2024-01-01,SMB,United States,Paid Search,Business,Healthcare,1-49,476.47
+AC01489,2024-03-22,Mid-Market,United States,Content,Growth,Professional Services,50-499,150.99
+AC01490,2025-01-06,SMB,United Kingdom,Referral,Starter,Education,1-49,57.9
+AC01491,2024-07-19,SMB,United States,Organic Search,Business,Technology,1-49,603.63
+AC01492,2024-12-23,Mid-Market,Australia,Partner,Growth,Healthcare,50-499,129.05
+AC01493,2024-01-22,SMB,United Kingdom,Content,Starter,Education,1-49,43.2
+AC01494,2024-08-31,SMB,Germany,Content,Growth,Education,1-49,142.45
+AC01495,2024-10-26,SMB,United States,Referral,Growth,Professional Services,1-49,170.85
+AC01496,2024-11-11,Enterprise,United Kingdom,Paid Search,Business,Healthcare,500+,898.31
+AC01497,2025-02-06,SMB,United States,Referral,Starter,Education,1-49,51.99
+AC01498,2025-07-24,SMB,India,Outbound,Business,Education,1-49,424.63
+AC01499,2024-12-07,SMB,United States,Outbound,Growth,Professional Services,1-49,139.57
+AC01500,2025-09-06,SMB,United States,Outbound,Starter,Financial Services,1-49,58.1
+AC01501,2025-01-22,SMB,United States,Referral,Starter,Professional Services,1-49,46.86
+AC01502,2024-07-09,Mid-Market,Germany,Organic Search,Business,Retail,50-499,422.29
+AC01503,2024-06-16,Mid-Market,United States,Referral,Growth,Professional Services,50-499,139.45
+AC01504,2024-08-23,Mid-Market,Canada,Organic Search,Growth,Technology,50-499,173.29
+AC01505,2025-03-12,Mid-Market,Australia,Organic Search,Starter,Professional Services,50-499,50.08
+AC01506,2024-06-26,SMB,Australia,Referral,Growth,Technology,1-49,130.7
+AC01507,2025-10-30,SMB,United States,Partner,Business,Education,1-49,469.4
+AC01508,2024-12-16,SMB,United States,Outbound,Starter,Healthcare,1-49,60.23
+AC01509,2025-09-23,SMB,United Kingdom,Outbound,Enterprise,Retail,1-49,1490.58
+AC01510,2025-05-14,Enterprise,United States,Outbound,Starter,Healthcare,500+,115.9
+AC01511,2024-08-31,Mid-Market,Canada,Outbound,Starter,Healthcare,50-499,42.58
+AC01512,2024-06-15,Enterprise,United States,Outbound,Growth,Professional Services,500+,237.14
+AC01513,2025-06-27,SMB,United Kingdom,Organic Search,Business,Professional Services,1-49,582.14
+AC01514,2024-08-29,SMB,United States,Partner,Starter,Financial Services,1-49,56.54
+AC01515,2024-06-29,SMB,United Kingdom,Organic Search,Growth,Technology,1-49,148.4
+AC01516,2025-11-11,SMB,United States,Organic Search,Starter,Financial Services,1-49,58.91
+AC01517,2024-12-18,SMB,Canada,Organic Search,Growth,Financial Services,1-49,144.7
+AC01518,2024-02-05,SMB,United States,Outbound,Growth,Professional Services,1-49,177.15
+AC01519,2024-12-27,SMB,India,Outbound,Enterprise,Professional Services,1-49,1220.49
+AC01520,2024-12-02,Enterprise,Canada,Content,Growth,Professional Services,500+,271.7
+AC01521,2025-09-23,SMB,United States,Content,Growth,Healthcare,1-49,176.53
+AC01522,2025-06-04,SMB,United States,Content,Growth,Professional Services,1-49,179.63
+AC01523,2024-05-19,Mid-Market,United States,Organic Search,Starter,Education,50-499,55.88
+AC01524,2024-04-19,SMB,United States,Outbound,Starter,Retail,1-49,53.97
+AC01525,2025-03-17,Mid-Market,United States,Outbound,Enterprise,Financial Services,50-499,1749.3
+AC01526,2024-02-04,Mid-Market,Germany,Outbound,Starter,Financial Services,50-499,54.8
+AC01527,2024-08-21,SMB,Canada,Organic Search,Business,Retail,1-49,456.29
+AC01528,2024-04-11,Mid-Market,United States,Organic Search,Starter,Healthcare,50-499,49.48
+AC01529,2024-01-16,SMB,United Kingdom,Content,Business,Technology,1-49,547.56
+AC01530,2025-11-02,Mid-Market,United States,Organic Search,Starter,Technology,50-499,52.16
+AC01531,2024-03-06,Mid-Market,India,Paid Search,Enterprise,Healthcare,50-499,1796.24
+AC01532,2024-01-07,Mid-Market,United States,Referral,Growth,Retail,50-499,150.97
+AC01533,2025-11-12,SMB,Australia,Organic Search,Starter,Retail,1-49,43.12
+AC01534,2024-05-17,SMB,Australia,Organic Search,Growth,Technology,1-49,133.59
+AC01535,2025-08-19,Mid-Market,United States,Content,Growth,Financial Services,50-499,175.93
+AC01536,2024-01-23,Enterprise,United States,Outbound,Starter,Retail,500+,68.08
+AC01537,2024-04-22,SMB,United States,Content,Starter,Retail,1-49,58.36
+AC01538,2024-03-21,Mid-Market,Germany,Paid Search,Business,Retail,50-499,411.68
+AC01539,2025-05-31,SMB,United Kingdom,Organic Search,Business,Retail,1-49,487.15
+AC01540,2025-03-29,Mid-Market,Canada,Paid Search,Starter,Healthcare,50-499,56.84
+AC01541,2024-12-13,Enterprise,Germany,Referral,Business,Education,500+,640.58
+AC01542,2024-06-25,SMB,Germany,Organic Search,Starter,Healthcare,1-49,57.33
+AC01543,2024-03-05,SMB,United Kingdom,Outbound,Starter,Technology,1-49,41.41
+AC01544,2025-02-20,SMB,United Kingdom,Content,Growth,Financial Services,1-49,153.5
+AC01545,2024-06-17,SMB,Australia,Referral,Starter,Professional Services,1-49,52.04
+AC01546,2025-03-07,SMB,United States,Paid Search,Starter,Technology,1-49,58.84
+AC01547,2025-05-17,SMB,Germany,Paid Search,Growth,Technology,1-49,125.48
+AC01548,2025-09-12,SMB,United States,Organic Search,Starter,Education,1-49,46.67
+AC01549,2024-12-27,SMB,United States,Paid Search,Starter,Retail,1-49,53.74
+AC01550,2024-01-04,SMB,Germany,Referral,Business,Technology,1-49,619.24
+AC01551,2024-07-24,SMB,United States,Paid Search,Growth,Education,1-49,176.08
+AC01552,2025-09-15,Mid-Market,United States,Referral,Business,Professional Services,50-499,589.28
+AC01553,2025-01-24,SMB,United States,Outbound,Growth,Financial Services,1-49,153.88
+AC01554,2025-03-28,Mid-Market,United Kingdom,Organic Search,Growth,Financial Services,50-499,157.04
+AC01555,2024-11-30,SMB,Germany,Organic Search,Starter,Technology,1-49,58.13
+AC01556,2024-04-28,SMB,United States,Organic Search,Business,Education,1-49,594.47
+AC01557,2025-10-17,SMB,United States,Organic Search,Starter,Healthcare,1-49,56.89
+AC01558,2025-07-19,SMB,United Kingdom,Referral,Starter,Professional Services,1-49,57.25
+AC01559,2025-12-28,SMB,India,Outbound,Business,Retail,1-49,596.72
+AC01560,2025-09-17,SMB,United States,Content,Business,Retail,1-49,424.75
+AC01561,2024-07-31,Mid-Market,India,Partner,Growth,Technology,50-499,138.82
+AC01562,2024-07-04,Mid-Market,India,Paid Search,Starter,Education,50-499,60.72
+AC01563,2024-06-30,SMB,United States,Organic Search,Starter,Professional Services,1-49,51.21
+AC01564,2025-11-02,SMB,Germany,Paid Search,Growth,Financial Services,1-49,131.03
+AC01565,2025-02-11,SMB,Canada,Paid Search,Business,Education,1-49,512.16
+AC01566,2024-11-28,Mid-Market,United Kingdom,Outbound,Growth,Healthcare,50-499,162.5
+AC01567,2025-12-08,Mid-Market,United Kingdom,Referral,Starter,Technology,50-499,57.46
+AC01568,2025-03-17,SMB,Germany,Organic Search,Starter,Technology,1-49,57.11
+AC01569,2025-10-26,SMB,Germany,Paid Search,Growth,Technology,1-49,122.5
+AC01570,2025-12-20,SMB,Australia,Organic Search,Growth,Retail,1-49,149.61
+AC01571,2024-02-28,SMB,India,Content,Starter,Education,1-49,39.65
+AC01572,2024-09-21,Mid-Market,United Kingdom,Organic Search,Starter,Technology,50-499,58.78
+AC01573,2025-06-20,Mid-Market,Germany,Organic Search,Starter,Education,50-499,43.03
+AC01574,2025-08-17,SMB,Germany,Organic Search,Starter,Technology,1-49,52.98
+AC01575,2024-04-18,SMB,United States,Outbound,Growth,Professional Services,1-49,157.46
+AC01576,2024-08-20,SMB,United States,Referral,Starter,Healthcare,1-49,52.99
+AC01577,2025-02-04,SMB,United Kingdom,Partner,Growth,Education,1-49,156.98
+AC01578,2025-08-07,SMB,Germany,Paid Search,Business,Education,1-49,559.89
+AC01579,2024-03-23,SMB,United States,Organic Search,Enterprise,Healthcare,1-49,1621.54
+AC01580,2025-03-15,Enterprise,Australia,Outbound,Enterprise,Technology,500+,2833.13
+AC01581,2024-08-04,SMB,United States,Organic Search,Starter,Professional Services,1-49,47.29
+AC01582,2024-06-07,SMB,United States,Organic Search,Starter,Education,1-49,51.25
+AC01583,2025-01-11,SMB,Canada,Referral,Starter,Technology,1-49,46.37
+AC01584,2024-10-29,SMB,United States,Organic Search,Business,Education,1-49,569.93
+AC01585,2025-04-09,Mid-Market,India,Organic Search,Starter,Education,50-499,46.21
+AC01586,2024-08-20,SMB,United States,Outbound,Growth,Education,1-49,174.76
+AC01587,2025-08-24,Mid-Market,India,Referral,Starter,Professional Services,50-499,42.44
+AC01588,2024-02-27,Mid-Market,United States,Paid Search,Starter,Professional Services,50-499,56.17
+AC01589,2025-09-22,SMB,India,Paid Search,Business,Professional Services,1-49,440.4
+AC01590,2024-01-22,SMB,Canada,Outbound,Growth,Retail,1-49,154.6
+AC01591,2025-06-21,Enterprise,United States,Organic Search,Growth,Healthcare,500+,323.97
+AC01592,2024-09-10,SMB,United States,Organic Search,Business,Technology,1-49,542.31
+AC01593,2024-10-07,SMB,United States,Partner,Starter,Healthcare,1-49,43.89
+AC01594,2024-01-14,Mid-Market,United Kingdom,Partner,Starter,Professional Services,50-499,56.74
+AC01595,2025-05-28,Mid-Market,Germany,Content,Growth,Healthcare,50-499,157.66
+AC01596,2024-04-30,SMB,United Kingdom,Paid Search,Growth,Professional Services,1-49,183.39
+AC01597,2025-04-26,SMB,United Kingdom,Organic Search,Growth,Financial Services,1-49,166.92
+AC01598,2025-06-14,SMB,United Kingdom,Referral,Starter,Professional Services,1-49,52.59
+AC01599,2025-09-09,Mid-Market,United Kingdom,Partner,Enterprise,Financial Services,50-499,1758.51
+AC01600,2025-06-01,SMB,Canada,Organic Search,Starter,Professional Services,1-49,44.04
+AC01601,2024-08-08,SMB,United Kingdom,Referral,Growth,Technology,1-49,161.63
+AC01602,2025-06-23,Mid-Market,Australia,Organic Search,Growth,Professional Services,50-499,145.38
+AC01603,2025-08-26,Enterprise,India,Outbound,Enterprise,Retail,500+,3676.82
+AC01604,2024-08-19,Mid-Market,United States,Outbound,Growth,Financial Services,50-499,120.84
+AC01605,2024-03-31,SMB,United States,Paid Search,Enterprise,Professional Services,1-49,1487.71
+AC01606,2025-10-12,SMB,United States,Content,Starter,Education,1-49,53.57
+AC01607,2024-04-18,Enterprise,United Kingdom,Content,Growth,Education,500+,360.7
+AC01608,2025-03-10,Enterprise,United States,Organic Search,Business,Retail,500+,671.06
+AC01609,2024-06-21,SMB,India,Paid Search,Growth,Retail,1-49,150.33
+AC01610,2024-04-02,SMB,Canada,Partner,Growth,Financial Services,1-49,176.18
+AC01611,2025-07-21,SMB,United Kingdom,Organic Search,Enterprise,Education,1-49,1338.72
+AC01612,2024-04-15,SMB,Germany,Paid Search,Starter,Professional Services,1-49,47.3
+AC01613,2025-05-04,SMB,United States,Paid Search,Growth,Financial Services,1-49,185.6
+AC01614,2025-05-21,SMB,Germany,Content,Business,Retail,1-49,604.17
+AC01615,2024-02-14,SMB,United States,Paid Search,Business,Technology,1-49,406.83
+AC01616,2024-05-06,Mid-Market,Canada,Outbound,Enterprise,Education,50-499,1556.94
+AC01617,2025-08-03,SMB,India,Paid Search,Business,Financial Services,1-49,413.89
+AC01618,2025-01-05,SMB,Germany,Organic Search,Starter,Retail,1-49,59.57
+AC01619,2024-03-29,SMB,Germany,Outbound,Enterprise,Education,1-49,1497.04
+AC01620,2025-12-25,SMB,United States,Organic Search,Growth,Professional Services,1-49,147.26
+AC01621,2024-07-12,SMB,Germany,Organic Search,Growth,Financial Services,1-49,137.5
+AC01622,2024-01-03,SMB,United Kingdom,Paid Search,Growth,Retail,1-49,157.34
+AC01623,2025-11-06,SMB,Canada,Partner,Business,Professional Services,1-49,431.76
+AC01624,2024-01-13,SMB,United States,Paid Search,Growth,Healthcare,1-49,172.77
+AC01625,2025-02-08,Mid-Market,United States,Organic Search,Business,Professional Services,50-499,509.5
+AC01626,2025-12-26,SMB,United Kingdom,Paid Search,Starter,Healthcare,1-49,51.69
+AC01627,2025-02-26,Mid-Market,United States,Paid Search,Starter,Education,50-499,57.74
+AC01628,2025-03-03,Mid-Market,Australia,Organic Search,Growth,Retail,50-499,131.61
+AC01629,2024-10-10,Mid-Market,Germany,Referral,Starter,Education,50-499,43.06
+AC01630,2024-04-02,SMB,India,Organic Search,Growth,Retail,1-49,147.41
+AC01631,2025-02-22,SMB,United States,Paid Search,Starter,Financial Services,1-49,56.53
+AC01632,2025-10-17,SMB,India,Partner,Growth,Professional Services,1-49,123.13
+AC01633,2024-03-07,Mid-Market,United States,Outbound,Starter,Education,50-499,56.73
+AC01634,2025-10-05,SMB,United Kingdom,Paid Search,Starter,Healthcare,1-49,50.24
+AC01635,2024-10-30,Enterprise,Germany,Paid Search,Growth,Financial Services,500+,265.35
+AC01636,2025-01-26,SMB,United States,Paid Search,Starter,Professional Services,1-49,51.64
+AC01637,2024-04-30,Mid-Market,United States,Content,Starter,Professional Services,50-499,40.44
+AC01638,2025-03-30,SMB,United States,Organic Search,Starter,Financial Services,1-49,44.71
+AC01639,2024-05-13,SMB,United Kingdom,Organic Search,Starter,Financial Services,1-49,55.85
+AC01640,2024-07-18,SMB,Germany,Referral,Growth,Education,1-49,146.84
+AC01641,2025-06-11,SMB,United States,Organic Search,Starter,Retail,1-49,51.56
+AC01642,2024-02-06,SMB,United States,Organic Search,Growth,Retail,1-49,182.55
+AC01643,2024-11-22,SMB,United Kingdom,Organic Search,Growth,Healthcare,1-49,122.3
+AC01644,2025-03-10,SMB,United States,Partner,Growth,Education,1-49,149.35
+AC01645,2024-04-06,SMB,Australia,Partner,Growth,Professional Services,1-49,143.42
+AC01646,2024-08-03,SMB,India,Partner,Starter,Technology,1-49,41.55
+AC01647,2024-09-08,Enterprise,Australia,Outbound,Enterprise,Technology,500+,3387.03
+AC01648,2025-04-30,SMB,Germany,Paid Search,Growth,Retail,1-49,183.67
+AC01649,2025-12-14,SMB,United Kingdom,Content,Starter,Education,1-49,46.07
+AC01650,2025-09-03,SMB,Germany,Outbound,Business,Retail,1-49,611.79
+AC01651,2024-05-18,SMB,United States,Outbound,Growth,Healthcare,1-49,121.56
+AC01652,2024-01-14,SMB,United States,Outbound,Growth,Retail,1-49,184.97
+AC01653,2024-02-07,SMB,Canada,Paid Search,Business,Professional Services,1-49,586.91
+AC01654,2025-03-11,Enterprise,United States,Paid Search,Starter,Education,500+,104.42
+AC01655,2024-04-24,SMB,India,Paid Search,Business,Education,1-49,533.83
+AC01656,2024-06-18,Mid-Market,Canada,Organic Search,Growth,Financial Services,50-499,172.73
+AC01657,2025-09-11,SMB,India,Referral,Growth,Education,1-49,140.61
+AC01658,2025-09-30,SMB,United States,Organic Search,Starter,Retail,1-49,47.0
+AC01659,2025-09-05,SMB,United Kingdom,Organic Search,Starter,Education,1-49,53.07
+AC01660,2024-07-04,SMB,Australia,Content,Enterprise,Retail,1-49,1298.42
+AC01661,2025-03-28,SMB,United States,Partner,Starter,Financial Services,1-49,41.81
+AC01662,2025-03-22,Mid-Market,United Kingdom,Referral,Starter,Healthcare,50-499,44.71
+AC01663,2024-05-15,Mid-Market,Canada,Paid Search,Growth,Financial Services,50-499,168.9
+AC01664,2025-02-08,SMB,India,Referral,Business,Professional Services,1-49,481.52
+AC01665,2025-01-18,SMB,Australia,Content,Starter,Technology,1-49,50.39
+AC01666,2024-10-16,SMB,United States,Partner,Business,Technology,1-49,443.09
+AC01667,2025-07-03,SMB,United Kingdom,Partner,Growth,Healthcare,1-49,132.21
+AC01668,2025-05-10,SMB,United Kingdom,Referral,Business,Financial Services,1-49,545.26
+AC01669,2025-01-24,SMB,United States,Paid Search,Starter,Healthcare,1-49,41.59
+AC01670,2025-06-14,Enterprise,United Kingdom,Partner,Starter,Education,500+,97.42
+AC01671,2025-07-11,SMB,United States,Content,Growth,Retail,1-49,146.07
+AC01672,2025-02-18,SMB,United States,Paid Search,Starter,Financial Services,1-49,54.0
+AC01673,2024-07-14,Mid-Market,United Kingdom,Paid Search,Growth,Financial Services,50-499,144.79
+AC01674,2025-07-08,Mid-Market,United States,Paid Search,Starter,Professional Services,50-499,57.86
+AC01675,2025-06-08,SMB,United Kingdom,Paid Search,Business,Financial Services,1-49,411.68
+AC01676,2025-12-19,SMB,United States,Content,Business,Technology,1-49,599.79
+AC01677,2024-04-19,Mid-Market,Australia,Outbound,Business,Healthcare,50-499,459.53
+AC01678,2024-11-02,Mid-Market,United States,Paid Search,Enterprise,Retail,50-499,1227.9
+AC01679,2025-11-06,SMB,India,Paid Search,Business,Professional Services,1-49,525.49
+AC01680,2025-01-11,Mid-Market,United States,Paid Search,Growth,Financial Services,50-499,134.24
+AC01681,2025-11-20,SMB,United Kingdom,Organic Search,Growth,Healthcare,1-49,149.99
+AC01682,2024-01-10,Mid-Market,United States,Referral,Business,Technology,50-499,579.36
+AC01683,2024-01-26,SMB,United States,Outbound,Enterprise,Technology,1-49,1733.14
+AC01684,2025-08-04,SMB,United Kingdom,Partner,Enterprise,Technology,1-49,1604.19
+AC01685,2024-09-19,SMB,Germany,Organic Search,Business,Professional Services,1-49,618.78
+AC01686,2025-01-15,SMB,India,Outbound,Starter,Technology,1-49,49.43
+AC01687,2024-11-08,SMB,United States,Outbound,Enterprise,Professional Services,1-49,1225.77
+AC01688,2024-10-25,SMB,United States,Paid Search,Enterprise,Education,1-49,1751.94
+AC01689,2025-11-17,SMB,Australia,Partner,Growth,Financial Services,1-49,134.04
+AC01690,2024-03-09,SMB,United Kingdom,Partner,Business,Education,1-49,438.77
+AC01691,2025-07-18,Mid-Market,United States,Outbound,Growth,Retail,50-499,123.89
+AC01692,2025-10-12,Mid-Market,Australia,Organic Search,Enterprise,Education,50-499,1420.38
+AC01693,2025-04-25,SMB,United Kingdom,Organic Search,Starter,Financial Services,1-49,46.39
+AC01694,2024-10-15,SMB,Canada,Referral,Business,Technology,1-49,467.19
+AC01695,2024-04-26,SMB,United States,Organic Search,Starter,Financial Services,1-49,52.28
+AC01696,2025-05-13,Mid-Market,United Kingdom,Paid Search,Starter,Education,50-499,55.77
+AC01697,2024-12-08,SMB,United States,Outbound,Starter,Retail,1-49,59.88
+AC01698,2024-04-19,SMB,Australia,Organic Search,Growth,Retail,1-49,125.51
+AC01699,2024-09-19,Enterprise,United States,Referral,Starter,Retail,500+,95.74
+AC01700,2025-12-03,Enterprise,Australia,Content,Enterprise,Technology,500+,2093.59
+AC01701,2024-07-12,SMB,Germany,Referral,Growth,Professional Services,1-49,125.78
+AC01702,2024-05-10,Mid-Market,Australia,Referral,Business,Professional Services,50-499,482.46
+AC01703,2025-05-13,SMB,United States,Referral,Starter,Technology,1-49,52.97
+AC01704,2024-05-25,Mid-Market,United States,Organic Search,Starter,Healthcare,50-499,56.41
+AC01705,2025-11-03,SMB,United Kingdom,Organic Search,Business,Retail,1-49,448.06
+AC01706,2025-09-19,SMB,United Kingdom,Partner,Business,Professional Services,1-49,549.2
+AC01707,2025-12-19,SMB,India,Paid Search,Growth,Professional Services,1-49,162.51
+AC01708,2025-10-29,SMB,United States,Paid Search,Business,Financial Services,1-49,592.23
+AC01709,2024-06-27,Mid-Market,Germany,Organic Search,Business,Education,50-499,469.65
+AC01710,2024-06-04,SMB,United States,Outbound,Growth,Retail,1-49,169.49
+AC01711,2024-09-07,Mid-Market,United States,Organic Search,Enterprise,Education,50-499,1706.46
+AC01712,2024-12-09,Mid-Market,United States,Outbound,Business,Retail,50-499,452.91
+AC01713,2025-10-05,SMB,Australia,Paid Search,Growth,Professional Services,1-49,160.85
+AC01714,2025-06-20,Mid-Market,United States,Referral,Growth,Education,50-499,164.47
+AC01715,2025-04-16,SMB,United States,Paid Search,Starter,Education,1-49,45.25
+AC01716,2025-10-04,SMB,Australia,Organic Search,Starter,Healthcare,1-49,49.16
+AC01717,2025-04-17,SMB,United Kingdom,Referral,Business,Healthcare,1-49,497.05
+AC01718,2024-10-04,Mid-Market,United States,Partner,Business,Technology,50-499,572.89
+AC01719,2024-10-28,Mid-Market,United States,Organic Search,Starter,Healthcare,50-499,39.22
+AC01720,2025-01-12,Mid-Market,United Kingdom,Paid Search,Growth,Healthcare,50-499,152.79
+AC01721,2024-03-05,Mid-Market,United States,Referral,Starter,Retail,50-499,43.26
+AC01722,2025-06-26,Enterprise,United States,Organic Search,Starter,Professional Services,500+,108.11
+AC01723,2025-04-22,SMB,Canada,Referral,Enterprise,Financial Services,1-49,1658.14
+AC01724,2025-06-18,Enterprise,United States,Organic Search,Growth,Retail,500+,273.74
+AC01725,2025-01-25,SMB,United Kingdom,Referral,Starter,Professional Services,1-49,51.15
+AC01726,2025-07-26,SMB,United States,Organic Search,Growth,Education,1-49,140.32
+AC01727,2025-11-25,SMB,United States,Referral,Growth,Retail,1-49,140.21
+AC01728,2025-02-20,SMB,United States,Paid Search,Business,Healthcare,1-49,566.52
+AC01729,2024-11-20,SMB,United States,Referral,Enterprise,Healthcare,1-49,1288.06
+AC01730,2024-03-17,SMB,United States,Paid Search,Growth,Retail,1-49,170.93
+AC01731,2025-07-23,SMB,United States,Content,Growth,Technology,1-49,163.12
+AC01732,2025-10-22,SMB,India,Referral,Growth,Professional Services,1-49,178.5
+AC01733,2025-05-26,Mid-Market,Germany,Outbound,Growth,Financial Services,50-499,136.64
+AC01734,2025-09-24,SMB,United States,Organic Search,Starter,Healthcare,1-49,50.36
+AC01735,2025-09-21,SMB,United Kingdom,Paid Search,Starter,Retail,1-49,40.06
+AC01736,2025-08-06,SMB,United Kingdom,Organic Search,Business,Professional Services,1-49,604.1
+AC01737,2025-01-02,SMB,Germany,Paid Search,Growth,Education,1-49,164.48
+AC01738,2024-03-13,SMB,United States,Partner,Growth,Financial Services,1-49,160.96
+AC01739,2024-01-03,Mid-Market,United States,Outbound,Starter,Education,50-499,55.36
+AC01740,2024-05-29,SMB,United States,Referral,Business,Healthcare,1-49,463.05
+AC01741,2024-11-11,Mid-Market,United States,Partner,Starter,Retail,50-499,52.52
+AC01742,2025-06-27,Mid-Market,United States,Organic Search,Growth,Financial Services,50-499,172.9
+AC01743,2024-11-29,SMB,Germany,Organic Search,Business,Financial Services,1-49,419.48
+AC01744,2024-01-17,Mid-Market,India,Outbound,Growth,Retail,50-499,183.49
+AC01745,2024-06-02,SMB,United States,Organic Search,Enterprise,Financial Services,1-49,1800.82
+AC01746,2025-12-16,Mid-Market,United Kingdom,Organic Search,Starter,Education,50-499,60.43
+AC01747,2025-12-23,Mid-Market,United States,Content,Business,Financial Services,50-499,580.71
+AC01748,2024-10-02,Mid-Market,United Kingdom,Content,Enterprise,Technology,50-499,1397.73
+AC01749,2025-08-11,Mid-Market,United Kingdom,Partner,Growth,Technology,50-499,158.19
+AC01750,2025-06-09,Mid-Market,United States,Paid Search,Growth,Professional Services,50-499,127.26
+AC01751,2025-11-11,Enterprise,Germany,Outbound,Growth,Education,500+,250.16
+AC01752,2025-10-10,SMB,India,Organic Search,Business,Technology,1-49,433.7
+AC01753,2025-04-04,Mid-Market,Canada,Paid Search,Business,Technology,50-499,593.85
+AC01754,2024-10-15,Mid-Market,Canada,Paid Search,Business,Technology,50-499,453.22
+AC01755,2025-04-03,SMB,United Kingdom,Content,Enterprise,Professional Services,1-49,1307.41
+AC01756,2024-08-21,Mid-Market,United States,Content,Growth,Financial Services,50-499,123.95
+AC01757,2024-09-11,SMB,United States,Partner,Growth,Education,1-49,166.9
+AC01758,2025-03-20,SMB,United Kingdom,Organic Search,Starter,Education,1-49,43.31
+AC01759,2025-02-21,SMB,United States,Referral,Business,Professional Services,1-49,443.59
+AC01760,2025-02-28,SMB,Germany,Paid Search,Business,Healthcare,1-49,437.31
+AC01761,2024-10-08,Mid-Market,United Kingdom,Content,Growth,Education,50-499,139.7
+AC01762,2024-10-26,SMB,United Kingdom,Organic Search,Starter,Healthcare,1-49,59.95
+AC01763,2024-01-08,SMB,United States,Organic Search,Growth,Financial Services,1-49,151.83
+AC01764,2025-03-15,SMB,India,Outbound,Business,Healthcare,1-49,457.78
+AC01765,2025-02-24,SMB,United States,Referral,Enterprise,Professional Services,1-49,1314.14
+AC01766,2025-11-14,Mid-Market,United States,Outbound,Starter,Healthcare,50-499,39.62
+AC01767,2025-01-03,Mid-Market,United States,Organic Search,Starter,Financial Services,50-499,47.25
+AC01768,2024-12-07,SMB,Canada,Outbound,Growth,Education,1-49,126.58
+AC01769,2024-02-19,SMB,India,Organic Search,Starter,Retail,1-49,39.8
+AC01770,2024-05-23,SMB,United States,Organic Search,Enterprise,Healthcare,1-49,1268.66
+AC01771,2024-09-04,SMB,India,Referral,Growth,Financial Services,1-49,140.56
+AC01772,2024-10-02,SMB,United States,Organic Search,Growth,Education,1-49,169.55
+AC01773,2024-09-22,SMB,Canada,Referral,Starter,Healthcare,1-49,40.68
+AC01774,2024-10-15,SMB,United States,Organic Search,Growth,Professional Services,1-49,164.71
+AC01775,2025-07-16,SMB,United Kingdom,Organic Search,Enterprise,Financial Services,1-49,1617.79
+AC01776,2024-04-05,SMB,Canada,Outbound,Growth,Financial Services,1-49,178.34
+AC01777,2024-08-30,SMB,United Kingdom,Organic Search,Starter,Technology,1-49,43.26
+AC01778,2024-04-29,Mid-Market,United States,Partner,Starter,Technology,50-499,56.71
+AC01779,2024-08-12,Mid-Market,Germany,Outbound,Enterprise,Technology,50-499,1782.59
+AC01780,2025-05-15,SMB,India,Organic Search,Enterprise,Retail,1-49,1857.89
+AC01781,2024-02-04,Mid-Market,United Kingdom,Outbound,Starter,Technology,50-499,57.03
+AC01782,2024-09-05,Mid-Market,Canada,Paid Search,Growth,Financial Services,50-499,127.5
+AC01783,2024-01-18,SMB,Germany,Paid Search,Starter,Financial Services,1-49,60.08
+AC01784,2025-11-29,SMB,United States,Organic Search,Growth,Professional Services,1-49,173.85
+AC01785,2025-06-15,SMB,Germany,Outbound,Starter,Education,1-49,43.88
+AC01786,2024-06-27,Mid-Market,United States,Referral,Business,Technology,50-499,436.3
+AC01787,2024-05-24,SMB,Australia,Referral,Enterprise,Education,1-49,1830.86
+AC01788,2024-03-13,Mid-Market,United States,Content,Starter,Retail,50-499,42.63
+AC01789,2024-12-11,SMB,United States,Paid Search,Growth,Technology,1-49,171.3
+AC01790,2025-07-04,SMB,United Kingdom,Content,Starter,Retail,1-49,48.14
+AC01791,2025-03-03,Enterprise,United Kingdom,Outbound,Starter,Education,500+,66.81
+AC01792,2025-10-06,SMB,Germany,Content,Starter,Financial Services,1-49,41.23
+AC01793,2024-09-08,Mid-Market,India,Content,Starter,Technology,50-499,55.19
+AC01794,2024-07-22,Enterprise,United States,Content,Enterprise,Financial Services,500+,2491.15
+AC01795,2024-12-15,Mid-Market,United States,Organic Search,Starter,Professional Services,50-499,59.05
+AC01796,2024-05-27,SMB,United States,Outbound,Business,Retail,1-49,441.5
+AC01797,2025-12-14,Mid-Market,United Kingdom,Outbound,Starter,Technology,50-499,41.61
+AC01798,2024-05-15,SMB,United Kingdom,Partner,Growth,Financial Services,1-49,132.36
+AC01799,2024-12-16,SMB,Germany,Paid Search,Growth,Education,1-49,124.47
+AC01800,2025-01-16,Mid-Market,Australia,Content,Enterprise,Healthcare,50-499,1860.36

@@ -1,0 +1,23 @@
+Account Count = DISTINCTCOUNT(Accounts[account_id])
+Paid Revenue = SUM(Invoices[paid_amount_usd])
+Invoiced Amount = SUM(Invoices[invoice_amount_usd])
+Invoice Count = COUNTROWS(Invoices)
+Failed Invoice Count = CALCULATE(COUNTROWS(Invoices), Invoices[invoice_status] = "Failed")
+Invoice Failure Rate = DIVIDE([Failed Invoice Count], [Invoice Count])
+Activated Accounts = CALCULATE(DISTINCTCOUNT(ProductEvents[account_id]), ProductEvents[event_name] = "first_project_created")
+Activation Rate = DIVIDE([Activated Accounts], [Account Count])
+Product Event Count = COUNTROWS(ProductEvents)
+Marketing Spend = SUM(MarketingSpend[spend_usd])
+Leads = SUM(MarketingSpend[leads])
+Cost per Lead = DIVIDE([Marketing Spend], [Leads])
+-- Add MRR and ARR only after creating a month-end active-subscription snapshot.
+-- Do not sum the subscription table directly across historical dates.
+Ended Subscriptions = CALCULATE(DISTINCTCOUNT(Subscriptions[subscription_id]), NOT ISBLANK(Subscriptions[end_date]))
+Ended Subscription Share = DIVIDE([Ended Subscriptions], DISTINCTCOUNT(Subscriptions[subscription_id]))
+Experiment Accounts = DISTINCTCOUNT(ExperimentAssignments[account_id])
+Experiment Conversions =
+CALCULATE(
+    COUNTROWS(ExperimentAssignments),
+    ExperimentAssignments[converted_30d] = TRUE()
+)
+Experiment Conversion Rate = DIVIDE([Experiment Conversions], [Experiment Accounts])

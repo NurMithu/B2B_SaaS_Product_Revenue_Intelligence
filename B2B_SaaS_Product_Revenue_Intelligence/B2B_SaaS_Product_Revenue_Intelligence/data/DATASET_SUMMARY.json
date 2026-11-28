@@ -1,0 +1,10 @@
+{
+  "accounts": 1800,
+  "subscriptions": 1800,
+  "invoices": 19463,
+  "users": 4551,
+  "product_events": 12928,
+  "marketing_spend_rows": 144,
+  "experiment_assignments": 1800,
+  "synthetic_data": true
+}
